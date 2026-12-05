@@ -8,10 +8,10 @@
   <meta name="theme-color" content="#f5f4ee">
   <title>Retatrutide Supplier Database — Supplier Atlas</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="tokens.css?v=atlas-2">
-  <link rel="stylesheet" href="styles.css?v=atlas-2">
-  <script src="data.js?v=atlas-2" defer></script>
-  <script src="app.js?v=atlas-2" defer></script>
+  <link rel="stylesheet" href="tokens.css?v=atlas-3">
+  <link rel="stylesheet" href="styles.css?v=atlas-3">
+  <script src="data.js?v=atlas-3" defer></script>
+  <script src="app.js?v=atlas-3" defer></script>
 </head>
 <body data-compound="retatrutide">
   <a class="skip-link" href="#directory">Skip to supplier directory</a>
@@ -35,7 +35,7 @@
         <div class="filter-options"><div class="checks"><label class="check"><input id="chinaOnly" type="checkbox">China-based only</label><label class="check"><input id="shipChinaOnly" type="checkbox">Ships to China only</label></div><div class="filter-actions"><button id="reset" type="button" class="text-button">Reset filters</button><button id="export" type="button" class="button">Export notes ↓</button></div></div>
       </form>
       <details class="workspace-tools"><summary>Workspace tools</summary><div class="workspace-actions"><button type="button" id="import" class="button secondary">Import notes ↑</button><button type="button" id="downloadHtml" class="button secondary">Download HTML ↓</button><button type="button" id="clearNotes" class="text-button">Clear saved notes</button><input class="sr-only" type="file" id="importFile" accept=".json,application/json" tabindex="-1" aria-label="Import notes JSON"></div><p class="saved-status" id="lastSaved"></p></details>
-      <div class="results-toolbar"><p class="results-count" id="count" role="status" aria-live="polite"></p><div class="sort-control"><label class="sort-field"><span>Sort by</span><select id="sort"><option value="original">Original order</option><option value="company">Domain</option><option value="location">Location</option><option value="china">China-based</option><option value="tests">Test records</option></select></label><button type="button" id="sortDirection" class="sort-direction" aria-label="Sort descending" aria-pressed="false">↑</button></div></div>
+      <div class="results-toolbar"><p class="results-count" id="count" role="status" aria-live="polite"></p><div class="sort-control"><label class="sort-field"><span>Sort by</span><select id="sort"><option value="updated">Last updated</option><option value="original">Original order</option><option value="company">Domain</option><option value="location">Location</option><option value="china">China-based</option><option value="tests">Test records</option></select></label><button type="button" id="sortDirection" class="sort-direction" aria-label="Sort descending" aria-pressed="false">↑</button></div></div>
       <div class="records" id="records" data-view="grid"></div>
       <div class="empty" id="empty" hidden><h3>No matching records.</h3><p>Try a broader search or clear your filters.</p><button id="emptyReset" type="button" class="button secondary">Reset filters</button></div>
     </section>

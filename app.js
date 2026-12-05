@@ -129,6 +129,7 @@
       if (supplier.domain === 'aurobiopeptide.com') badges.append(badge('Featured record'));
       if (supplier.china_based) badges.append(badge(supplier.china_confirmed ? 'China-based · confirmed' : 'China-based · likely'));
       if (supplier.test_count > 0) badges.append(badge(`${supplier.test_count} Janoshik test${supplier.test_count === 1 ? '' : 's'}`, 'neutral'));
+      if (supplier.last_updated) badges.append(badge(`Updated ${supplier.last_updated}`, 'neutral'));
       const status = statusFor(supplier);
       if (status !== 'new') badges.append(badge(statuses[status] || status, status === 'dead' ? 'danger' : 'neutral'));
       if (supplier.outreach_status === 'scam') badges.append(badge('Scam flagged in research', 'danger'));
@@ -203,7 +204,7 @@
   let reverseSort = false;
   function updateSortDirection() {
     const sort = byId('sort').value;
-    const descending = ['tests','china'].includes(sort) !== reverseSort;
+    const descending = ['tests','china','updated'].includes(sort) !== reverseSort;
     byId('sortDirection').textContent = descending ? '↓' : '↑';
     byId('sortDirection').disabled = sort === 'original';
     byId('sortDirection').setAttribute('aria-label', descending ? 'Sort ascending' : 'Sort descending');
@@ -214,6 +215,7 @@
     const filtered = suppliers.filter(matches);
     if (sort !== 'original') filtered.sort((a,b) => {
       if (sort === 'tests') return (b.test_count || 0) - (a.test_count || 0);
+      if (sort === 'updated') return String(b.last_updated || '').localeCompare(String(a.last_updated || ''));
       if (sort === 'china') return Number(Boolean(b.china_based)) - Number(Boolean(a.china_based));
       const key = sort === 'company' && reta ? 'domain' : sort;
       return String(a[key] || '').localeCompare(String(b[key] || ''), 'en');
@@ -242,7 +244,7 @@
   byId('sortDirection').addEventListener('click', () => { reverseSort = !reverseSort; updateSortDirection(); render(); });
   function resetFilters() {
     HTMLFormElement.prototype.reset.call(byId('filters'));
-    byId('sort').value = reta ? 'original' : 'company';
+    byId('sort').value = reta ? 'updated' : 'company';
     reverseSort = false;
     updateSortDirection();
     render();

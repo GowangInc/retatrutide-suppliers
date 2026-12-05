@@ -36,7 +36,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/157288-RT20_PQSMTQNEHEKC"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "apeptides.com",
@@ -68,7 +69,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.apeptides.com/h-col-104.html"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "apiscn.com",
@@ -96,7 +98,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Dead lead",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "belugachem.com",
@@ -127,7 +130,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://baijingchem.lookchem.com"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "biochempartner.com",
@@ -158,7 +162,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.biochempartner.com/about/contact-us"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "certapeptides.com",
@@ -190,7 +195,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/172228-Retatrutide_15mg_ETNHRY5SK3KZ"
     ],
     "source": "janoshik",
-    "reachable": false
+    "reachable": false,
+    "last_updated": ""
   },
   {
     "domain": "chnbio.com.cn",
@@ -218,7 +224,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "crystalpeptides.eu",
@@ -255,7 +262,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/155710-BPC_157_TB_500_blend_1010mg_EU_supplier_worldwide_99_purity_ZBQPTWT5LTEG"
     ],
     "source": "janoshik",
-    "reachable": false
+    "reachable": false,
+    "last_updated": ""
   },
   {
     "domain": "czyys.com",
@@ -283,7 +291,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Dead lead",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "ecobiowellness.com",
@@ -311,7 +320,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Dead lead",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "gotopbio.com",
@@ -339,7 +349,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "gtaipeptide.com",
@@ -367,7 +378,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Dead lead",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": false
+    "reachable": false,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "h2opharm.com",
@@ -398,7 +410,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.h2opharm.com"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "handomchemicals.com",
@@ -432,7 +445,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.handomchemicals.com/faqs/"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "hangzhoupeps.com",
@@ -466,7 +480,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/171889-Retatrutide_15mg_CFXGW82RRM6M"
     ],
     "source": "janoshik",
-    "reachable": false
+    "reachable": false,
+    "last_updated": ""
   },
   {
     "domain": "hkuppeptide.com",
@@ -501,7 +516,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/147614-Retatrutide_20mg_18KP8GKURRHB"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "hlextract.com",
@@ -533,7 +549,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.hlextract.com/about-us"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "hmmpeptide.com",
@@ -569,7 +586,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/167355-Retatrutide_15mg_5HQLM3CR6HG6"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "hpebio.com",
@@ -609,7 +627,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/199964-CU50_HPE_Peptides_Manufacturer_F5QTMNCQHQHT"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "hspeptides.com",
@@ -646,7 +665,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/165694-Retatrutide_30mg_Y36K4KG98CAG"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "htraresearch.cn",
@@ -682,7 +702,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/125225-BPC157_5mgTB500_5mg_EFX8TP11HD6R"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "huahepeptide.com",
@@ -716,7 +737,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/196379-Retatrutide_1099_6N4P42ANPI9Y"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "huarongpharm.com",
@@ -747,7 +769,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.huarongpharm.com"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "innopeptide.com",
@@ -788,7 +811,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/219574-Retatrutide_20mgHighQuality_Wholesale_1R9U3YRCXNQ8"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "jsjpharm.cn",
@@ -816,7 +840,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "jszkhy.com",
@@ -844,7 +869,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "jxlbiotech.com",
@@ -875,7 +901,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.jxlbiotech.com"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "ktswpeptide.com",
@@ -912,7 +939,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/196378-Retatrutide_10_99_852_47111689_91ZTTZJ9G2UU"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "licensedpeptides.com",
@@ -947,7 +975,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/82282-Retatrutide_40mg_995_Purity_Guaranteed_1_Rated_USA_Supplier_Same_Day_FAST_Shipping_USA_Canada_247_PhoneEmail_Customer_Support_I3NR16JGXTL8"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "liguan88.com",
@@ -975,7 +1004,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "lkpeptech.com",
@@ -1009,7 +1039,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/194668-Retatrutide_V69PL4TCSSX6"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "llybio.com",
@@ -1044,7 +1075,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/149759-Retatrutide_20mg_N7MTRFA575RS"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "mandybio.com",
@@ -1079,7 +1111,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/101518-RT30_Mandy_factory_global_supply_C1SIAREU81PJ"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "meipeptide.com",
@@ -1114,7 +1147,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/71881-Retatrutide_10mg_GF5J1TLEG7TC"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "metrixllc.com",
@@ -1142,7 +1176,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "SCAM — avoid",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "minstargroup.com",
@@ -1170,7 +1205,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "mjtpeptides.com",
@@ -1205,7 +1241,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/137659-Retatrutide_30mg_WDPGYYWXFVJV"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "motifbiotech.com",
@@ -1237,7 +1274,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.motifbiotech.com/about.html"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "novapeptide.shop",
@@ -1273,7 +1311,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/157289-RT20_4J2EREUANXUS"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "optimumsourceresearch.com",
@@ -1307,7 +1346,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/122735-Retatrutide_20mg_IQQIPVFUWUR6"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "ouropeptides.com",
@@ -1341,7 +1381,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/166431-Retatrutide_30mg_UK_and_EU_supplier_9986_purity_AR8ZPY8HHW6L"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "pep-syn.com",
@@ -1369,7 +1410,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "LookChem_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "peptgenesis.com",
@@ -1397,7 +1439,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "peptide-china.com",
@@ -1429,7 +1472,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.peptide-china.com/contact/show.php?id=98"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "peptidegurus.com",
@@ -1473,7 +1517,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/49134-TIRZEPATIDE_30MG_GX29DJZIX4UR"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "qhpeptides.com",
@@ -1510,7 +1555,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/229058-KPVKPV10_BC4FBG59B6VP"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "rayshine-peptide.com",
@@ -1545,7 +1591,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/134404-Retatrutide_30mg_Q7Y5WYIAGFQP"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "reta-peptide.com",
@@ -1581,7 +1628,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/71592-Retatrutide_10mg_N8E64RIPV1IZ"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "royal-peptides.com",
@@ -1615,7 +1663,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/198264-Retatrutide_30mg_Wholesale_Bulk_Kits_USA_Canada_EU_TVWBNPMH8M4I"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "sahepeptides.com",
@@ -1654,7 +1703,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/121837-Selank_10mg_ECG2EUHYVVV5"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "sdhanjiang.com",
@@ -1685,7 +1735,8 @@ globalThis.RETATRUTIDE_DATA = [
       "http://www.sdhanjiang.com"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "sdwinnerbio.com",
@@ -1713,7 +1764,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "sigmatech-peptide.com",
@@ -1749,7 +1801,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/76278-Tirzepatide_60mg_SJ1HVE6GM6RI"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "snbiopharm.com",
@@ -1777,7 +1830,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "superpharmagroup.com",
@@ -1809,7 +1863,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.superpharmagroup.com"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "sxmqchem.com",
@@ -1840,7 +1895,8 @@ globalThis.RETATRUTIDE_DATA = [
       "http://mingqichem.lookchem.com"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "synpeptide.cn",
@@ -1868,7 +1924,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "taikangbio.com",
@@ -1902,7 +1959,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/147613-Retatrutide_20mg_XJ4Y6BMWRULS"
     ],
     "source": "janoshik",
-    "reachable": false
+    "reachable": false,
+    "last_updated": ""
   },
   {
     "domain": "taishijie.com",
@@ -1934,7 +1992,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/147611-Retatrutide_20mg_E7SLLIB2H47B"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "takele.cn",
@@ -1966,7 +2025,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.chem17.com/st414195/product_38896799.html"
     ],
     "source": "discovery",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "thinhealpeptide.com",
@@ -1994,7 +2054,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "chinese_language_search_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "tsurgex.com",
@@ -2022,7 +2083,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Direct contact available",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "typeptide.com",
@@ -2050,7 +2112,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Dead lead",
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "vicopeptide.com",
@@ -2083,7 +2146,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/147615-Retatrutide_20mg_25TU8MHKPYG3"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "xiushi-bio.com",
@@ -2111,7 +2175,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "LookChem_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "yacoo.com.cn",
@@ -2139,7 +2204,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "SCAM — avoid",
     "source_urls": [],
     "source": "inbound_email_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-07-23"
   },
   {
     "domain": "youmeibio.com",
@@ -2167,7 +2233,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "zhixiachem.com",
@@ -2195,7 +2262,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "previous_order_2025_or_earlier",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "zjpeptix.com",
@@ -2228,7 +2296,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/147610-Retatrutide_20mg_VCLNHTZT3YR7"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-05"
   },
   {
     "domain": "zztai-tech.com",
@@ -2262,7 +2331,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/69929-Retatrutide_10mg_TA2CQT3F44X9"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "agoodpeptide.com",
@@ -2298,7 +2368,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/211260-Tirzepatide_30mg_Global_Supply_Wholesale_Price_Factory_94YHXKENMFL2"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "apeptix.com",
@@ -2332,7 +2403,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/254463-Retatrutide_10mg_Whatsapp44_7521_802627_VLPZHW34HVG2"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "baodingpeptide.com",
@@ -2373,7 +2445,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/214606-Selank_10mg_12202181630_JK45U9V67EYI"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "cocerpeptides.com",
@@ -2407,7 +2480,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/169452-cjc_no_dac_10mg_Cocer_PeptidesWhatsApp852_6904_8891_RJ17C8UYZLCS"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "dankangpeptidesourcefactory.com",
@@ -2440,7 +2514,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/200705-Officially_Certified_Peptides_WhatsApp_852_6879_3637_R9G5UZX84PIK"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "dcxpeptides.com",
@@ -2474,7 +2549,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/229051-TirzepatideTR30_KWEJ4XS3YG2F"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "europeptides.com",
@@ -2507,7 +2583,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/244713-Sample_10_VA8GXH7AATH5"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "graypep.com",
@@ -2541,7 +2618,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/249674-eloralintide_10mg_B43TDJVMN9VT"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "hemanpeptide.com",
@@ -2575,7 +2653,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/87710-Tesamorelin_10mg_ZTSDQHENGIJ2"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "hhmpeptide.com",
@@ -2608,7 +2687,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/167347-Tirzepatide_20mg_U3T6A3232NMH"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "hypeptides.com",
@@ -2641,7 +2721,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/216429-Retatrutide_20mgRT20_I8VC4IUBI5S6"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "keshunpeptide.com",
@@ -2693,7 +2774,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/214523-Retatrutide_30mg_16837774622_L4T7QHKCSVXZ"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "lipo-peptide.com",
@@ -2728,7 +2810,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/197034-Retat_20MG_NW87BM44TH1A"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "longevityprolabs.com",
@@ -2763,7 +2846,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/237403-tb4_7FXJNAKUER1M"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "mandybio.cn",
@@ -2796,7 +2880,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/210951-RT30_Mandy_peptide_factory_supplies_worldwide_BVRS5PDKA6VT"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "novabioresearch.co.uk",
@@ -2829,7 +2914,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/230680-Sample_1_HRFJMFMUNFQC"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "novapepbio.com",
@@ -2862,7 +2948,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/216117-Tirzepatide_20mg_MCR3SFS8PAVT"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "nwfbio.com",
@@ -2898,7 +2985,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/227334-MS15_NOVIF_Peptide_Factory_Supplies_Worldwide_6X9RE8XZQA9N"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "pentechpharma.com",
@@ -2933,7 +3021,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/151451-Sample_2_EE4BRHSQZ28U"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "peptnex.com",
@@ -2968,7 +3057,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/254476-GHKCU_100mg_5QCUCRLKLA1H"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "pepvitalab.com",
@@ -3002,7 +3092,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/254455-Tesamorelin_10mg_WhatsApp852_5592_8519_RJ2193587WEZ"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "pepvor.com",
@@ -3036,7 +3127,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/254468-BPC157_10mg_Whatsapp852_6310_3121_IMA457SU6S1C"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "qscpeptidology.com",
@@ -3072,7 +3164,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/238822-Sample_4_PF2XMCQR9LWA"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "rkpeptides.com",
@@ -3106,7 +3199,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/212978-Retatrutide_20_WhatsApp_852_5971_0184_2FVB2UL4LA87"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "shengbaopeptide.com",
@@ -3147,7 +3241,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/214521-Retatrutide_30mg_18303180889_ALETWIB6EFM6"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "ssrbio.com",
@@ -3180,7 +3275,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/123809-Tirzepatide_30MG_Wholesale_Global_supply_IK3RE3TKXJ3P"
     ],
     "source": "janoshik",
-    "reachable": false
+    "reachable": false,
+    "last_updated": ""
   },
   {
     "domain": "stppe.com",
@@ -3213,7 +3309,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/226450-BPC157_BC5HighQuality_Wholesale_Support_customization_J4LUU8LSXGA4"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "sulanpeptide.net",
@@ -3247,7 +3344,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/221573-Retatrutide_20mg_sulanpeptidenet_is_our_only_official_website_1KV4Y5NB3529"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "topxpeptide.com",
@@ -3280,7 +3378,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/229073-GHKCu_CU50_TTVI4R64MFN3"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "uwa-biotech.com",
@@ -3316,7 +3415,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/226480-mazdutide10mg_TM14HDMEDBZC"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "verpep.com",
@@ -3350,7 +3450,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/254475-GHKCU_100mg_KIKRUUJIA2UQ"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "vesu-tech.com",
@@ -3384,7 +3485,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/249675-eloralintide_10mg_YHYK1HHDZF1Y"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "zaihanbiz.com",
@@ -3417,7 +3519,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/230326-TR30_85255127503_CQM7D5JFJWMZ"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "zenovapeptide.com",
@@ -3452,7 +3555,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/216133-Retatrutide_20mg_VEET2694X1EL"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "zlzpeptide.com",
@@ -3485,7 +3589,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/89403-Tirzepatide_120mg_WBMGCUCL6CRM"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "zypep.com",
@@ -3519,7 +3624,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/254461-SS31_10mg_Whatsapp852_4624_0045_PL9PI6LHPBZV"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "zyzhuoyanlab.com",
@@ -3552,7 +3658,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/123419-BB10BPC_5mg_TB_5mg_8VNWREBM4NLI"
     ],
     "source": "janoshik",
-    "reachable": false
+    "reachable": false,
+    "last_updated": ""
   },
   {
     "domain": "alphabiopharma.info",
@@ -3591,7 +3698,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/244077-Halotestin_IKTZYVA1HZJ6"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "arionpeptides.com",
@@ -3625,7 +3733,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/248765-GHKCu_pen_100mg_84TA8EKLDS2I"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "blackfin.live",
@@ -3658,7 +3767,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/237410-Eloralintide_5mg_WHCGW2HK4DT1"
     ],
     "source": "janoshik",
-    "reachable": false
+    "reachable": false,
+    "last_updated": ""
   },
   {
     "domain": "calibre-pens.co.uk",
@@ -3693,7 +3803,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/238149-Klow_80mg_GHKCUBPC157TB4KPV_27TA1SPPUHMR"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "cellpeptresearch.com",
@@ -3728,7 +3839,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/242671-Dual_Chamber_Tesamorelin_Cartridge_4Y5TT9DQY2V6"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "herculabs.eu",
@@ -3761,7 +3873,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/210643-Tirzepatide_10mg_YAF8JXM97SLS"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "jiudapeptide.com",
@@ -3794,7 +3907,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/211414-Retatrutide_30mg_RT30_WhatsApp852_6567_0922_3QAAJG39ZB2X"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "kangpeptide.com",
@@ -3827,7 +3941,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/171262-Tirzepatide_15mgTR15_RTBDCUQ5DL6T"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "lilipeptide.com",
@@ -3861,7 +3976,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/171215-Retatrutide_30mgRT30_VEYD2QSTY48Y"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "maximumpeps.com",
@@ -3894,7 +4010,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/101176-GLP3RT_20mg_KD46UNDLFB2U"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "modern-peptides.com",
@@ -3933,7 +4050,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/223612-GHKCu_100mg_ZWQXJBS5N7FT"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "tenghuibio.com",
@@ -3966,7 +4084,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/236615-Sample_5_L64QHSMZ8TV9"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "wtwtechnology.com",
@@ -4000,7 +4119,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/169300-Tirze_10mgTR10_6YDUILNDAEAQ"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "yupeptide.com",
@@ -4033,7 +4153,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/211396-Tirzepatide_30mg_TR30_WhatsApp852_6618_9298_U4ZRHHSJM1M8"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   },
   {
     "domain": "zfmbio.com",
@@ -4066,6 +4187,7 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/237553-Retatrutide_30mg_RT30_Y64USMPUDFQC"
     ],
     "source": "janoshik",
-    "reachable": true
+    "reachable": true,
+    "last_updated": ""
   }
 ];
