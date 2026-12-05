@@ -2748,8 +2748,8 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik KLOW80 context; Form: Contact-Us.html Form/index (no captcha)",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/214529-Retatrutide_60mg_16837774622_7YY79WPTAV6S",
@@ -2775,7 +2775,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "lipo-peptide.com",
@@ -2837,8 +2837,8 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik context; Form: contact-us Bricksforge — Turnstile configured",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/240537-pt141_SPM2UM3PJE14",
@@ -2847,7 +2847,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "mandybio.cn",
@@ -2975,8 +2975,8 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik RT15 #227331; Form: contact FormSubmit AJAX (no captcha)",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/227331-RT15_NOVIF_Peptide_Factory_Supplies_Worldwide_CYTG6CUAWSM4",
@@ -2986,7 +2986,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "pentechpharma.com",
@@ -3119,8 +3119,8 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik RT10 #254464; Form: contact-us MetForm — reCAPTCHA v2",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/254464-Retatrutide_10mg_Whatsapp852_6310_3121_29G7GR6BMH32",
@@ -3128,7 +3128,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "qscpeptidology.com",
@@ -3191,8 +3191,8 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik Tize 20mg #223032; Form: none (col.jsp contact page)",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/223032-Tizepatide_20mg_WhatsApp_852_5971_0184_VAWYKIBEP8VU",
@@ -3200,7 +3200,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "shengbaopeptide.com",
@@ -3968,8 +3968,8 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "JS shell site; login redirect; Janoshik RT30 #171215; No form",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/171207-Tirzepatide_30mgTR30_SF7Y5EUJ9Q2N",
@@ -3977,7 +3977,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T16:27:07.000Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "maximumpeps.com",
@@ -4003,15 +4003,15 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik context; Form: contact/ WPForms AJAX (no captcha widget)",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/101176-GLP3RT_20mg_KD46UNDLFB2U"
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T16:27:07.000Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "modern-peptides.com",
@@ -4037,8 +4037,8 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Cloudflare 403 direct; indexed contacts; Janoshik RT20 #79432 (US/Canada shipping); No form",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/79432-Retatrutide_20mg_Shipping_to_US_Canada_6JSFMTXBIQYF",
@@ -4051,7 +4051,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T16:27:07.000Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "tenghuibio.com",
@@ -4077,15 +4077,15 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik context; Form: contact-us.asp addtop.asp (no captcha)",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/236615-Sample_5_L64QHSMZ8TV9"
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T16:27:07.000Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "wtwtechnology.com",
@@ -4146,15 +4146,15 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik Tirze 30mg #211396; visible-vs-mailto email mismatches noted; Form: contact-us.asp addtop.asp (no captcha)",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/211396-Tirzepatide_30mg_TR30_WhatsApp852_6618_9298_U4ZRHHSJM1M8"
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T16:27:07.000Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   },
   {
     "domain": "zfmbio.com",
@@ -4180,14 +4180,14 @@ globalThis.RETATRUTIDE_DATA = [
     "relationship_note": "",
     "other_products": "",
     "notes": "Janoshik RT30 #237553; Form: contact-us.html inquiry API — image captcha",
-    "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/237553-Retatrutide_30mg_RT30_Y64USMPUDFQC"
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T16:27:07.000Z"
+    "last_updated": "2026-12-05T20:00:51.688Z"
   }
 ];
