@@ -489,8 +489,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "99.818%/20mg batch: vicopeptide.com; Batch cluster: 147614,147615",
     "other_products": "Semaglutide 10mg/15mg/20mg, Cagrilintide 5mg, GHK-CU 50mg/100mg, MT-2 10mg",
     "notes": "Hong Kong-based (not mainland China). About page has Chinese company name: 香港优普肽生物科技有限公司. Claims GLP-1 focus. Site has 'coming soon' overlays on shop/product pages requiring login to access. Product pages visible on homepage carousel. WooCommerce-based. Low-effort site with lorem ipsum placeholder text, suggesting active but not professionally complete.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://hkuppeptide.com/",
       "https://hkuppeptide.com/product/product-name-9/",
@@ -701,8 +701,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "99.772%/9.74mg batch: ktswpeptide.com; Batch cluster: 196378,196379,196381",
     "other_products": "Tirzepatide (Tirz 10mg), BPC-157 10mg, and full product catalog across multiple categories",
     "notes": "Guangzhou-based manufacturer claiming since 2006. 4600+ customers and 35+ IP claimed. Multiple HK (+852) and UK (+44) WhatsApp numbers. adminbuy.cn CMS template. No e-commerce. Research chemical disclaimer.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://www.huahepeptide.com/",
       "https://www.huahepeptide.com/?about/",
@@ -861,8 +861,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[raw powder/API] Peptide API manufacturer. Company website focuses entirely on peptide APIs (Tirzepatide, Atosiban, Somatostatin, etc.). Retatrutide listing: GMP Manufacturer, ISO9001:2015 audited, NDC Number Available, USDMF Filing. Product form: raw peptide API/research powder. GMP-certified peptide workshop. 10+ API production approvals, 16 invention patents. Strongest peptide-specific candidate.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://hrbjxl.lookchem.com/products/CasNo-2381089-83-2-Retatrutide--34138442.html",
       "https://www.jxlbiotech.com"
