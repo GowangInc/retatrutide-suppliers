@@ -3,7 +3,7 @@
 const fs = require('fs');
 const sent = new Set();
 // burst sends verified in INBOX.Sent + manual resend
-for (const line of fs.readFileSync('/tmp/reta-mail/confirmed.txt', 'utf8').split('\n')) {
+for (const f of ['/tmp/reta-mail/confirmed-ps.txt', '/tmp/reta-mail/confirmed-new.txt']) for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
   if (line.trim()) sent.add(line.trim());
 }
 // background sender results
@@ -26,6 +26,7 @@ for (const s of data) {
     if (s.outreach_status !== 'contacted' || !(s.outreach_detail || '').includes(today)) {
       updated++;
       s.outreach_status = 'contacted';
+      s.last_updated = today;
       s.outreach_detail = `Contacted ${today} (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).`;
     }
   } else {

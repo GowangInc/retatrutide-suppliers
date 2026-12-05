@@ -37,7 +37,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "apeptides.com",
@@ -70,7 +70,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "apiscn.com",
@@ -99,7 +99,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "belugachem.com",
@@ -131,7 +131,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "biochempartner.com",
@@ -163,7 +163,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "certapeptides.com",
@@ -196,7 +196,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": false,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "chnbio.com.cn",
@@ -225,7 +225,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "crystalpeptides.eu",
@@ -263,7 +263,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": false,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "czyys.com",
@@ -292,7 +292,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "ecobiowellness.com",
@@ -321,7 +321,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "gotopbio.com",
@@ -350,7 +350,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "gtaipeptide.com",
@@ -379,7 +379,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": false,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "h2opharm.com",
@@ -411,7 +411,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "handomchemicals.com",
@@ -446,7 +446,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hangzhoupeps.com",
@@ -481,7 +481,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": false,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hkuppeptide.com",
@@ -517,7 +517,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hlextract.com",
@@ -550,7 +550,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hmmpeptide.com",
@@ -587,7 +587,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hpebio.com",
@@ -628,7 +628,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hspeptides.com",
@@ -666,7 +666,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "htraresearch.cn",
@@ -703,7 +703,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "huahepeptide.com",
@@ -738,7 +738,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "huarongpharm.com",
@@ -770,7 +770,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "innopeptide.com",
@@ -812,7 +812,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "jsjpharm.cn",
@@ -841,7 +841,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "jszkhy.com",
@@ -870,7 +870,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "jxlbiotech.com",
@@ -902,7 +902,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "ktswpeptide.com",
@@ -940,7 +940,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "licensedpeptides.com",
@@ -976,7 +976,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "liguan88.com",
@@ -1005,7 +1005,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "lkpeptech.com",
@@ -1040,7 +1040,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "llybio.com",
@@ -1076,7 +1076,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "mandybio.com",
@@ -1112,7 +1112,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "meipeptide.com",
@@ -1148,7 +1148,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "metrixllc.com",
@@ -1177,7 +1177,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "minstargroup.com",
@@ -1206,7 +1206,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "mjtpeptides.com",
@@ -1242,7 +1242,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "motifbiotech.com",
@@ -1275,7 +1275,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "novapeptide.shop",
@@ -1312,7 +1312,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "optimumsourceresearch.com",
@@ -1347,7 +1347,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "ouropeptides.com",
@@ -1382,7 +1382,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "pep-syn.com",
@@ -1411,7 +1411,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "LookChem_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "peptgenesis.com",
@@ -1440,7 +1440,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "peptide-china.com",
@@ -1473,7 +1473,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "peptidegurus.com",
@@ -1518,7 +1518,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "qhpeptides.com",
@@ -1556,7 +1556,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "rayshine-peptide.com",
@@ -1592,7 +1592,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "reta-peptide.com",
@@ -1629,7 +1629,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "royal-peptides.com",
@@ -1664,7 +1664,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "sahepeptides.com",
@@ -1704,7 +1704,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "sdhanjiang.com",
@@ -1736,7 +1736,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "sdwinnerbio.com",
@@ -1765,7 +1765,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "sigmatech-peptide.com",
@@ -1802,7 +1802,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "snbiopharm.com",
@@ -1831,7 +1831,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "superpharmagroup.com",
@@ -1864,7 +1864,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "sxmqchem.com",
@@ -1896,7 +1896,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "synpeptide.cn",
@@ -1925,7 +1925,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "taikangbio.com",
@@ -1960,7 +1960,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": false,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "taishijie.com",
@@ -1993,7 +1993,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "takele.cn",
@@ -2026,7 +2026,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "discovery",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "thinhealpeptide.com",
@@ -2055,7 +2055,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "chinese_language_search_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "tsurgex.com",
@@ -2084,7 +2084,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "typeptide.com",
@@ -2113,7 +2113,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "ChemicalBook_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "vicopeptide.com",
@@ -2147,7 +2147,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "xiushi-bio.com",
@@ -2176,7 +2176,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "LookChem_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "yacoo.com.cn",
@@ -2205,7 +2205,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_email_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-07-23"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "youmeibio.com",
@@ -2234,7 +2234,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zhixiachem.com",
@@ -2263,7 +2263,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [],
     "source": "previous_order_2025_or_earlier",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zjpeptix.com",
@@ -2297,7 +2297,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zztai-tech.com",
@@ -2332,7 +2332,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "agoodpeptide.com",
@@ -2369,7 +2369,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "apeptix.com",
@@ -2404,7 +2404,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "baodingpeptide.com",
@@ -2446,7 +2446,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "cocerpeptides.com",
@@ -2515,7 +2515,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "dcxpeptides.com",
@@ -2550,7 +2550,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "europeptides.com",
@@ -2584,7 +2584,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "graypep.com",
@@ -2619,7 +2619,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hemanpeptide.com",
@@ -2654,7 +2654,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hhmpeptide.com",
@@ -2688,7 +2688,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "hypeptides.com",
@@ -2722,7 +2722,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "keshunpeptide.com",
@@ -2775,7 +2775,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "lipo-peptide.com",
@@ -2811,7 +2811,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "longevityprolabs.com",
@@ -2847,7 +2847,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "mandybio.cn",
@@ -2881,7 +2881,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "novabioresearch.co.uk",
@@ -2915,7 +2915,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "novapepbio.com",
@@ -2949,7 +2949,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "nwfbio.com",
@@ -2986,7 +2986,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "pentechpharma.com",
@@ -3022,7 +3022,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "peptnex.com",
@@ -3058,7 +3058,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "pepvitalab.com",
@@ -3093,7 +3093,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "pepvor.com",
@@ -3128,7 +3128,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "qscpeptidology.com",
@@ -3165,7 +3165,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "rkpeptides.com",
@@ -3200,7 +3200,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "shengbaopeptide.com",
@@ -3242,7 +3242,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "ssrbio.com",
@@ -3276,7 +3276,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": false,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "stppe.com",
@@ -3310,7 +3310,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "sulanpeptide.net",
@@ -3345,7 +3345,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "topxpeptide.com",
@@ -3379,7 +3379,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "uwa-biotech.com",
@@ -3416,7 +3416,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "verpep.com",
@@ -3451,7 +3451,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "vesu-tech.com",
@@ -3486,7 +3486,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zaihanbiz.com",
@@ -3520,7 +3520,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zenovapeptide.com",
@@ -3556,7 +3556,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zlzpeptide.com",
@@ -3590,7 +3590,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zypep.com",
@@ -3625,7 +3625,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zyzhuoyanlab.com",
@@ -3659,7 +3659,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": false,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "alphabiopharma.info",
@@ -3699,7 +3699,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "arionpeptides.com",
@@ -3734,7 +3734,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "blackfin.live",
@@ -3768,7 +3768,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": false,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "calibre-pens.co.uk",
@@ -3804,7 +3804,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "cellpeptresearch.com",
@@ -3840,7 +3840,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "herculabs.eu",
@@ -3874,7 +3874,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "jiudapeptide.com",
@@ -3908,7 +3908,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "kangpeptide.com",
@@ -3942,7 +3942,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "lilipeptide.com",
@@ -3977,7 +3977,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "maximumpeps.com",
@@ -4011,7 +4011,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "modern-peptides.com",
@@ -4051,7 +4051,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "tenghuibio.com",
@@ -4085,7 +4085,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "wtwtechnology.com",
@@ -4120,7 +4120,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "yupeptide.com",
@@ -4154,7 +4154,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   },
   {
     "domain": "zfmbio.com",
@@ -4188,6 +4188,6 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": ""
+    "last_updated": "2026-12-06"
   }
 ];
