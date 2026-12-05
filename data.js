@@ -963,8 +963,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "Plastic (company name is Shanghai Huahaige Plastic Co., Ltd.)",
     "notes": "Company is a plastic manufacturer/trader — Retatrutide is clearly not their product. Likely a broker using LookChem leads. Red flag.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [],
     "source": "inbound_inquiry_2026-07-23",
     "reachable": true
