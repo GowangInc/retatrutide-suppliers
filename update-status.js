@@ -1,0 +1,35 @@
+// Sets outreach_status='contacted' + outreach_detail for confirmed-sent domains.
+// Usage: node update-status.js
+const fs = require('fs');
+const sent = new Set();
+// burst sends verified in INBOX.Sent + manual resend
+for (const line of fs.readFileSync('/tmp/reta-mail/confirmed.txt', 'utf8').split('\n')) {
+  if (line.trim()) sent.add(line.trim());
+}
+// background sender results
+const logPath = '/tmp/reta-mail/sendlog.txt';
+if (fs.existsSync(logPath)) {
+  for (const l of fs.readFileSync(logPath, 'utf8').split('\n')) {
+    if (l.startsWith('OK')) { const d = (l.split(' ')[2] || '').replace('.json', ''); if (d) sent.add(d); }
+  }
+}
+const file = '/tmp/reta-refresh/data.js';
+const src = fs.readFileSync(file, 'utf8');
+const g = new Function(src + '; return RETATRUTIDE_DATA;');
+const data = g();
+const today = '2026-12-05';
+let updated = 0, missing = [];
+for (const s of data) {
+  const eligible = s.email && s.reachable !== false && s.outreach_status !== 'dead' && s.outreach_status !== 'scam';
+  if (!eligible) continue;
+  if (sent.has(s.domain)) {
+    if (s.outreach_status !== 'contacted' || !(s.outreach_detail || '').includes(today)) updated++;
+    s.outreach_status = 'contacted';
+    s.outreach_detail = `Contacted ${today} (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).`;
+  } else {
+    missing.push(s.domain);
+  }
+}
+console.log(`changed=${updated} confirmed-sent=${sent.size} not-confirmed=${missing.join(',') || 'none'}`);
+fs.writeFileSync(file, '/* Supplier records preserved from the original public directory. */\nglobalThis.RETATRUTIDE_DATA = ' + JSON.stringify(data, null, 2) + ';\n');
+console.log('data.js rewritten');
