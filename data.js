@@ -422,7 +422,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "[raw powder/API] 10+ year export experience. Supplier/trader with partner factories — not a self-owned manufacturer per FAQ. Retatrutide offered as bulk API (≥98% purity, COA downloadable) and lyophilized vials (≥99% purity, 5/10/15/20/30mg). Full specification table with purity, endotoxin, residual solvents. Sequence disclosed. 24-month shelf life. Contact form submitted 2026-07-23 inquiring about 30mg vials or larger format. Sells lyophilized vials at 5/10/15/20/30mg — confirmed vial format supplier. Has downloadable COA on product page. Dalian-based, info@handomchemicals.com, +86 1599858453...",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (John Wang, Export Director): Reta 60mg $300/10-vial kit + GHK-Cu 50mg $50/10-vial kit + $60 shipping = $410 delivered Thailand incl. customs clearance; 9-13 days; wire/Wise/Revolut/USDT/USDC/ETH/BTC (no Alipay/WeChat); no per-batch COA but third-party test w/ replacement or refund guarantee; 20 vials bacteriostatic water free.",
     "source_urls": [
       "https://www.handomchemicals.com/retatrutide-product/",
       "https://www.handomchemicals.com/retatrutide-lyophilized-powder-product/",
