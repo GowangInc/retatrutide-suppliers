@@ -1808,7 +1808,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "[finished vials + bulk] Chemical R&D/trading company. Pharmaceutical raw materials, intermediates, plant extracts. Retatrutide listing as lyophilized peptide powder 99% purity in finished vial sizes (5mg/10mg/15mg/30mg). Product form: both raw bulk powder AND pre-measured finished vials. US warehouse stock available. Claims 20 years industry experience.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). REPLIED 2026-12-05 (Miss Michelle): gave WhatsApp +86 18092428356 — no quote yet, follow up there.",
     "source_urls": [
       "https://mingqichem.lookchem.com/products/CasNo-2381089-83-2-US-Warehouse-Retatrutide-Lyophilized-Peptide-Powder-99-Purity-5mg-10mg-15mg-30mg-Delivery-time-4days-37001540.html",
       "http://mingqichem.lookchem.com"
