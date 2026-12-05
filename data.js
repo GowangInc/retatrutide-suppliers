@@ -1290,7 +1290,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "tirzepatide, semaglutide, cagrilintide, BPC-157, TB-500, SS-31, Semax, Selank, MOTS-C, GHK-Cu, IGF-1 LR3, Vitamin B12, Glutathione, 5-Amino-1MQ, Semax, Selank",
     "notes": "US domestic-only research peptide vendor. Retatrutide product page links to publicly verifiable Janoshik COAs showing 99%+ purity. Claims ≥99% HPLC purity on every batch. High site quality — clean design, clear policies.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). REPLIED 2026-12-05: only ships within the United States — cannot deliver to Thailand.",
     "source_urls": [
       "https://optimumsourceresearch.com/",
       "https://optimumsourceresearch.com/product/r-10mg-triple-agonist-gip-glp-1-glucagon/",
