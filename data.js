@@ -2048,8 +2048,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "99.818%/20mg batch: hkuppeptide.com; Batch cluster: 147614,147615",
     "other_products": "Mazdutide, GHK-CU, Glow 70mg, Klow 80mg, MOTS-c, Tirzepatide, Cagrilintide, Semaglutide, Semax, MT-2, Ipamorelin, BPC-157, TB-500",
     "notes": "; Company claims established 2006, 4600+ customers, 35+ IP rights. Office in Nanshan District, Shenzhen. Retatrutide specs: 2mg/5mg/10mg/20mg vials, 10 vials/box, ≥99% purity. Janoshik test report #147613 linked. Product category: Weight loss & Metabolic.",
-    "outreach_status": "dead",
-    "outreach_detail": "Direct contact available BOUNCED 2026-12-05: spam-rejected by their MX (554 5.7.1 mx1.yunyou.top, same filter as huahepeptide). Email unreachable.",
+    "outreach_status": "no_form",
+    "outreach_detail": "Direct contact available BOUNCED 2026-12-05: spam-rejected by their MX (554 5.7.1 mx1.yunyou.top, same filter as huahepeptide). Email channel unusable (their WhatsApp remains an option).",
     "source_urls": [
       "https://www.vicopeptide.com/",
       "https://www.vicopeptide.com/?contact/",
