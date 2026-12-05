@@ -892,8 +892,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "99.772%/9.74mg batch: huahepeptide.com; Batch cluster: 196378,196379,196381",
     "other_products": "Tirzepatide (Tirz 10mg), Cagrilin 10mg, Semaglutide + Cagrilintide combos, Mazdutide 10mg, Survodutide 10mg, AOD9604, MOTS-C, SLU-PP-332, Tesamorelin, VIP, BPC157+TB500, TB500, SS-31, NAD+, Glutathione, IGF-1LR3, HGH, Ipamorelin, GHRP-6, CJC-1295 DAC/NO-DAC, Thymalin, LL37, MT-2, GLOW, ARA290, BOTOX, Lemon Bottle, Pinealon, KPV, and 100+ more across 4 categories",
     "notes": "Shenzhen-based. Claims established 2008 (about page) or 2006 (homepage). adminbuy.cn CMS. HK (+852) WhatsApp numbers. No WeChat/Telegram. HPLC test report image available. Additional WhatsApps: +85244844293, +85244413998. No e-commerce. Email domain @ktswpeptide.com.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://www.ktswpeptide.com/",
       "https://www.ktswpeptide.com/?about/",
