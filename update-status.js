@@ -10,7 +10,7 @@ for (const f of ['/tmp/reta-mail/confirmed-ps.txt', '/tmp/reta-mail/confirmed-ne
 for (const logPath of ['/tmp/reta-mail/sendlog.txt', '/tmp/reta-mail2/sendlog.txt']) {
 if (fs.existsSync(logPath)) {
   for (const l of fs.readFileSync(logPath, 'utf8').split('\n')) {
-    const dm = (l.match(/\d{2}-([\w.-]+\.(?:com|net|info|eu|cn|co\.uk|live))/) || [])[1]; if (dm) sent.add(dm);
+    if(!/^(OK|RUN st=0)/.test(l)) continue; const dm = (l.match(/\d{2}-([\w.-]+\.(?:com|net|info|eu|cn|co\.uk|live))/) || [])[1]; if (dm) sent.add(dm);
   }
 }
 }
