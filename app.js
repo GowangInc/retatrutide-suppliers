@@ -129,7 +129,7 @@
       if (supplier.domain === 'aurobiopeptide.com') badges.append(badge('Featured record'));
       if (supplier.china_based) badges.append(badge(supplier.china_confirmed ? 'China-based · confirmed' : 'China-based · likely'));
       if (supplier.test_count > 0) badges.append(badge(`${supplier.test_count} Janoshik test${supplier.test_count === 1 ? '' : 's'}`, 'neutral'));
-      if (supplier.last_updated) badges.append(badge(`Updated ${supplier.last_updated}`, 'neutral'));
+      if (supplier.last_updated) badges.append(badge(`Updated ${String(supplier.last_updated).slice(0, 10)}`, 'neutral'));
       const status = statusFor(supplier);
       if (status !== 'new') badges.append(badge(statuses[status] || status, status === 'dead' ? 'danger' : 'neutral'));
       if (supplier.outreach_status === 'scam') badges.append(badge('Scam flagged in research', 'danger'));
