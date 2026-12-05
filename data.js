@@ -3867,7 +3867,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik Tirze 10mg #210643; Form: contact-us item_meta AJAX (no captcha)",
     "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_detail": " REPLIED 2026-12-05: no 60mg Retatrutide (only 10mg), no 60mg GHK-Cu (only 50mg), and does not ship to Thailand — not viable for this order.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/210643-Tirzepatide_10mg_YAF8JXM97SLS"
