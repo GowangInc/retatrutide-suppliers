@@ -577,7 +577,7 @@ globalThis.RETATRUTIDE_DATA = [
     "location_evidence": "",
     "china_based": true,
     "ships_to_china": null,
-    "prices": "5mg $44; 10mg $57; 15mg $77; 20mg $99; 30mg $129; 40mg $154; 50mg $176; 60mg $251; 100mg $319",
+    "prices": "RT60 Retatrutide 60mg*10vials $210/kit (price list 2026-12-05, cheapest); CU50 GHK-Cu 50mg*10vials $30; CU100 $40; no 60mg GHK-Cu",
     "price_notes": "USD per vial. 99% purity claimed. All sizes/prices transparently listed on product page.",
     "moq": "10 vials/1 box retail; 50 boxes custom",
     "email": "moczomagrann@gmail.com",
@@ -593,7 +593,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Tirzepatide, Semaglutide, MOTS-C, BPC157, TB500, NAD+, BBG70, KLOW80, Tesamorelin, GHK-CU, BB10, Ipamorelin, KPV, DSIP, KissPeptin-10, Epithalon, PT-141, IG01, Snap8, CJC-1295, CP10, Selank, and more",
     "notes": "China manufacturer (Hangzhou). UK (+44) and HK (+852) WhatsApp numbers. All Gmail contacts. Crypto-only payments. Research chemical disclaimer. Only site with fully transparent public pricing.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (Yvette, WhatsApp +447514450014): RT60 $210/10-vial kit + CU50 $30 from price list xlsx. Ships to Thailand ONLY if buyer handles customs clearance themselves (no transport method on their side); shipping cost/time not stated.",
     "source_urls": [
       "https://www.hpebio.com/",
       "https://www.hpebio.com/products/retatrutide-5mg.html",
