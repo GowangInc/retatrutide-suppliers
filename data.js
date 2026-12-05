@@ -2288,7 +2288,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Wolverine (TB500+BPC157), KLOW, BPC157, TB500, GHK-CU, Cagrilintide, Semaglutide, Tirzepatide, MT1",
     "notes": "; Claims 17 years industry experience. Self-identifies as manufacturer ('Manufactuer'). GMP-compliant workshop with closed purification design, ISO 7 (Class 10,000). Retatrutide specs: 5mg/10mg/15mg/20mg/30mg/50mg, >99% purity, supports custom specs. Direct Janoshik test reports linked for Retatrutide, Tirzepatide, GHK-CU. Footer says 9+ years. Multiple factory photos displayed.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). BOUNCE 2026-12-05: zjpeptix@zjpeptix.com 421 downstream error (transient, may retry). Telegram @Apeptix fallback.",
     "source_urls": [
       "https://zjpeptix.com/product/retatrutide/",
       "https://zjpeptix.com/about/",
