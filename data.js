@@ -991,8 +991,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "semaglutide, tirzepatide, melanotan II, BPC157, TB500, selank, epithalon, semax, SS-31",
     "notes": "No physical address anywhere on site. All social media links are placeholders (xtemos.studio demo theme). Telegram link actually points to Twitter. UK phone/WhatsApp (+44). Website is a generic WooCommerce template with placeholder FAQ text. Suspicious credibility. Retatrutide product page has no chemical details — just placeholder FAQ about subscriptions. Treat with caution.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://www.lkpeptech.com/",
       "https://www.lkpeptech.com/product/retatrutide/",
@@ -1025,8 +1025,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "tirzepatide, semaglutide, MOTS-c, BPC 157, TB500, NAD+, HCG, GLOW70, klow80, tesamorelin, ipamorelin, semax, selank",
     "notes": "Global supplier with UK WhatsApp numbers. No physical address listed. Claims Janoshik testing. Built on same Chinese CMS platform (悟空建站) as mjtpeptides. Likely China-based but operating through UK front numbers.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
     "source_urls": [
       "https://www.llybio.com/",
       "https://www.llybio.com/pro_58890214.html",
