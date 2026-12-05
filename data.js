@@ -3137,7 +3137,7 @@ globalThis.RETATRUTIDE_DATA = [
     "location_evidence": "Janoshik registry source 2026-12-05",
     "china_based": null,
     "ships_to_china": null,
-    "prices": "",
+    "prices": "Retatrutide 60mg 99.547%: $391.92/vial, 10-vial kit $313.54 (≈$31.4/vial). GHK-Cu: no 60mg — 50mg $30.92/kit $24.74, 100mg $51.92/kit $41.54.",
     "price_notes": "",
     "moq": "",
     "email": "support@qscpeptidology.com",
@@ -3155,7 +3155,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik context; Form: contact /api/inbox JSON (no captcha)",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (Daniel, support@qscpeptidology.com): ships to Thailand ~9 business days, no MOQ, crypto/PayPal/Alipay/WeChat, batch COA + HPLC-MS provided. Price list: qscpeptidology.com/price-list.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/238816-Sample_1_82D6SQM2GSR2",
