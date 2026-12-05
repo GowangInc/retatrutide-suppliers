@@ -26,7 +26,7 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => byId('toast').classList.remove('show'), 3500);
   }
-  const statuses = {new:'Not contacted', contacted:'Responded', replied:'In conversation', ordered:'Shipped', dead:'Dead'};
+  const statuses = {new:'Not contacted', contacted:'Inquiry sent', replied:'In conversation', ordered:'Shipped', dead:'Dead'};
   let notes = Object.create(null);
   if (reta) {
     try {
