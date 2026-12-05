@@ -3795,7 +3795,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Peptide pen supplier; site 403s direct fetch; No form",
     "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_detail": " BOUNCED 2026-12-05: sales@calibre-pens.co.uk rejected 550 5.4.1 access denied (EXO). Fallback: WhatsApp +447885706958 or Telegram @calibrepens.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/252483-Retatrutide_100mg_Pen_3ml_of_solution_see_comments_5J82XMC7K183",
@@ -3803,7 +3803,7 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/238149-Klow_80mg_GHKCUBPC157TB4KPV_27TA1SPPUHMR"
     ],
     "source": "janoshik",
-    "reachable": true,
+    "reachable": false,
     "last_updated": "2026-12-05T16:27:07.000Z"
   },
   {
