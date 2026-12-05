@@ -667,7 +667,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Tirzepatide (Tirze), Semaglutide (Sema), MT2, and 3 other unlabeled products under HUAGONGPIN category",
     "notes": "Minimal CMS site with leftover demo content from 2018. No pricing, no e-commerce, no certs claimed. Contact only via Gmail and HK WhatsApp. Yiwu, Zhejiang-based. Low-effort site maintenance.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). REPLIED 2026-12-05 (TRA H): non-substantive (\"I have already contacted you\") — no prices given.",
     "source_urls": [
       "https://htraresearch.cn/",
       "https://htraresearch.cn/product/html/?141.html",
