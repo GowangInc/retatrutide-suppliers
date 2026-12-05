@@ -236,7 +236,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "99.852",
-    "test_count": 3,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -251,7 +251,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://web.archive.org/web/20260604164305/https://crystalpeptides.eu/",
       "https://verify.janoshik.com/tests/163573-Retatrutide_30mg_EU_supplier_worldwide_99_purity_KTZBAAUCGS6A",
       "https://verify.janoshik.com/tests/163571-Retatrutide_10mg_EU_supplier_worldwide_99_purity_4ND5RXEWBGFB",
-      "https://verify.janoshik.com/tests/163572-Retatrutide_20mg_EU_supplier_worldwide_99_purity_THC88ILYEN8S"
+      "https://verify.janoshik.com/tests/163572-Retatrutide_20mg_EU_supplier_worldwide_99_purity_THC88ILYEN8S",
+      "https://verify.janoshik.com/tests/155710-BPC_157_TB_500_blend_1010mg_EU_supplier_worldwide_99_purity_ZBQPTWT5LTEG"
     ],
     "source": "janoshik",
     "reachable": false
@@ -586,7 +587,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "99% Purity, Janoshik Analytical, COA available on site",
     "purity": "99.878",
-    "test_count": 1,
+    "test_count": 4,
     "shipping_notes": "Same-day ship. US 7-10d (UPS/FedEx). Europe 8-12d (DHL). Others: USPS/EMS/dedicated lines.",
     "payment": "USDT, BTC, USDC, Ethereum (2026-12-05 quote)",
     "batch_group": "",
@@ -602,7 +603,10 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.hpebio.com/certificate.html",
       "https://www.hpebio.com/pkg-shp.html",
       "https://www.hpebio.com/products.html",
-      "https://verify.janoshik.com/tests/199969-RT30_HPE_Peptides_Manufacturer_X4EJJV8J1AAF"
+      "https://verify.janoshik.com/tests/199969-RT30_HPE_Peptides_Manufacturer_X4EJJV8J1AAF",
+      "https://verify.janoshik.com/tests/199953-KLOW80_HPE_Peptides_Manufacturer_1EY37NM7QKRS",
+      "https://verify.janoshik.com/tests/199967-TR20_HPE_Peptides_Manufacturer_EP9VQJPCDDH8",
+      "https://verify.janoshik.com/tests/199964-CU50_HPE_Peptides_Manufacturer_F5QTMNCQHQHT"
     ],
     "source": "janoshik",
     "reachable": true
@@ -660,7 +664,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "99.802",
-    "test_count": 1,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -674,7 +678,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://htraresearch.cn/product/class/?74.html",
       "https://htraresearch.cn/page/html/about.php",
       "https://htraresearch.cn/page/html/contact.php",
-      "https://verify.janoshik.com/tests/125229-Retatrutide_40mg_Y8YYLJ7TGNRR"
+      "https://verify.janoshik.com/tests/125229-Retatrutide_40mg_Y8YYLJ7TGNRR",
+      "https://verify.janoshik.com/tests/125225-BPC157_5mgTB500_5mg_EFX8TP11HD6R"
     ],
     "source": "janoshik",
     "reachable": true
@@ -778,7 +783,9 @@ globalThis.RETATRUTIDE_DATA = [
       "https://verify.janoshik.com/tests/155863-Retatrutide_20mg_Ships_within_the_USA_Fast_4T1IUX1119DD",
       "https://verify.janoshik.com/tests/155864-Retatrutide_30mg_Ships_within_the_USA_Fast_K2TK75DHRT6Z",
       "https://verify.janoshik.com/tests/101082-Retatrutide_10mg_Ships_within_the_USA_Fast_9QJBSKKXU256",
-      "https://verify.janoshik.com/tests/101083-Retatrutide_20mg_Ships_within_the_USA_Fast_N7PPUVKCQ7GD"
+      "https://verify.janoshik.com/tests/101083-Retatrutide_20mg_Ships_within_the_USA_Fast_N7PPUVKCQ7GD",
+      "https://verify.janoshik.com/tests/219577-Retatrutide_100mgHighQuality_Wholesale_41L6M7JQ3JUR",
+      "https://verify.janoshik.com/tests/219574-Retatrutide_20mgHighQuality_Wholesale_1R9U3YRCXNQ8"
     ],
     "source": "janoshik",
     "reachable": true
@@ -901,7 +908,8 @@ globalThis.RETATRUTIDE_DATA = [
       "https://www.ktswpeptide.com/?lm2/31.html",
       "https://www.ktswpeptide.com/?lm2/77.html",
       "https://www.ktswpeptide.com/?list_16/201.html",
-      "https://verify.janoshik.com/tests/196378-Retatrutide_1099_91ZTTZJ9G2UU"
+      "https://verify.janoshik.com/tests/196378-Retatrutide_1099_91ZTTZJ9G2UU",
+      "https://verify.janoshik.com/tests/196378-Retatrutide_10_99_852_47111689_91ZTTZJ9G2UU"
     ],
     "source": "janoshik",
     "reachable": true
@@ -1439,7 +1447,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "Janoshik (third-party, >98% purity), GMP (claimed partnered manufacturers), ISO 9001:2008 (claimed), WHO/GMP (claimed), COA, HPLC, MS",
     "purity": "99.506",
-    "test_count": 2,
+    "test_count": 10,
     "shipping_notes": "Global shipping claimed. Warehouses in USA, Europe, Canada, UK, Mexico. 'Fast and compliant domestic shipping from US-based warehouse' for US orders.",
     "payment": "Zelle, CashApp, Venmo, bank transfer, crypto",
     "batch_group": "",
@@ -1453,7 +1461,16 @@ globalThis.RETATRUTIDE_DATA = [
       "https://peptidegurus.com/product/retatrutide-10mg-2/",
       "https://peptidegurus.com/contact-us-2/",
       "https://verify.janoshik.com/tests/57046-Retatrutide_10MG_PeptideGurus_TG3NDJDPD2TS",
-      "https://verify.janoshik.com/tests/147022-Retatrutide_10mgDomestic_shipping_from_USA_Europe_and_UK_1135MMG6UTDL"
+      "https://verify.janoshik.com/tests/147022-Retatrutide_10mgDomestic_shipping_from_USA_Europe_and_UK_1135MMG6UTDL",
+      "https://verify.janoshik.com/tests/49936-AOD9604sterility_test_UDSHUWRQC2U1",
+      "https://verify.janoshik.com/tests/74788-Tesamorelin_10_mg_Domestic_shipping_from_USA_and_UK_QIVZRI32PRZJ",
+      "https://verify.janoshik.com/tests/84269-Retatrutide_20mg_in_stock_in_USAEUUKCanadaChina_KWCV6JHGIH3B",
+      "https://verify.janoshik.com/tests/53078-Tirzepatide_30MG_Heavy_Metal_test_P9DP2ESE8F53",
+      "https://verify.janoshik.com/tests/65640-Tirzepatide_10MG_UKUSA_STATESIDE_VR1QFEPGL2GJ",
+      "https://verify.janoshik.com/tests/53436-TIRZEPATIDE_30MG_Sterility_Test_2345KL6UCVXD",
+      "https://verify.janoshik.com/tests/45530-HGH_10IU_peptidegurus_GGVQ4HSHS2XC",
+      "https://verify.janoshik.com/tests/63709-Retatrutide_10_mg_Domestic_Shipping_in_the_USA_UK_RBH1NW2D4JDC",
+      "https://verify.janoshik.com/tests/49134-TIRZEPATIDE_30MG_GX29DJZIX4UR"
     ],
     "source": "janoshik",
     "reachable": true
@@ -1474,7 +1491,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "COA (claims products tested for purity)",
     "purity": "99.876",
-    "test_count": 1,
+    "test_count": 3,
     "shipping_notes": "Not explicitly stated on site. FAQ mentions shipping labels and tracking via email. Claims to test products for purity.",
     "payment": "",
     "batch_group": "",
@@ -1488,7 +1505,9 @@ globalThis.RETATRUTIDE_DATA = [
       "https://qhpeptides.com/?contact/",
       "https://qhpeptides.com/?about/",
       "https://qhpeptides.com/?news/",
-      "https://verify.janoshik.com/tests/173791-Retatrutide_60mgRT60_93XXRDP694NA"
+      "https://verify.janoshik.com/tests/173791-Retatrutide_60mgRT60_93XXRDP694NA",
+      "https://verify.janoshik.com/tests/229028-TirzepatideTR60_AF4WZA7BBSML",
+      "https://verify.janoshik.com/tests/229058-KPVKPV10_BC4FBG59B6VP"
     ],
     "source": "janoshik",
     "reachable": true
@@ -1614,7 +1633,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "Factory quality inspection lab testing, Third-party lab testing, Purity greater than 99%, COA available",
     "purity": "99.482",
-    "test_count": 1,
+    "test_count": 6,
     "shipping_notes": "US/UK/Australia/East Asia: 5-7 days. Other countries: 10-15 days. Ship from factory warehouse to Hong Kong freight forwarder then international express. Customs clearance support. Philippines orders track via internal network.",
     "payment": "",
     "batch_group": "",
@@ -1627,7 +1646,12 @@ globalThis.RETATRUTIDE_DATA = [
       "http://www.sahepeptides.com/bk_28460928.html",
       "http://www.sahepeptides.com/bk_28460926.html",
       "http://www.sahepeptides.com/pro_57461090.html",
-      "https://verify.janoshik.com/tests/121829-Retatrutide_30mg_VWIF1B9M48ML"
+      "https://verify.janoshik.com/tests/121829-Retatrutide_30mg_VWIF1B9M48ML",
+      "https://verify.janoshik.com/tests/172211-Tirzepatide_30mg_MH1LJLAISVDT",
+      "https://verify.janoshik.com/tests/121827-GHKCU_100mg_MPIFHJSSLG6P",
+      "https://verify.janoshik.com/tests/121832-NAD_500mg_ZWDXE2FRIJTE",
+      "https://verify.janoshik.com/tests/121834-CP10_CJC1295_without_DAC_5mg_IPA_5mg_PTQIHYGMNU3F",
+      "https://verify.janoshik.com/tests/121837-Selank_10mg_ECG2EUHYVVV5"
     ],
     "source": "janoshik",
     "reachable": true
@@ -1707,7 +1731,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "Imported equipment + full-process quality control, Third-party testing, Test Report page on site",
     "purity": "99.631",
-    "test_count": 1,
+    "test_count": 3,
     "shipping_notes": "Lead time within 3 business days. Shipping time about 8-10 business days. Resend free for shipping problems. Full refund for quality problems. Support TT/BTC/USDT full refund.",
     "payment": "BTC, TT, USDT, USDC, PAYPAL, ETH",
     "batch_group": "",
@@ -1720,7 +1744,9 @@ globalThis.RETATRUTIDE_DATA = [
       "https://sigmatech-peptide.com/ProDetail.aspx?ProID=130",
       "https://sigmatech-peptide.com/Contact.aspx?ClassID=23",
       "https://sigmatech-peptide.com/About.aspx?ClassID=2",
-      "https://verify.janoshik.com/tests/155554-Retatrutide_10mg_53HWZG9WKEN5"
+      "https://verify.janoshik.com/tests/155554-Retatrutide_10mg_53HWZG9WKEN5",
+      "https://verify.janoshik.com/tests/79207-NAD500mg_QMDHXECJV39S",
+      "https://verify.janoshik.com/tests/76278-Tirzepatide_60mg_SJ1HVE6GM6RI"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2254,7 +2280,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 4,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2265,7 +2291,11 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/229919-Retatrutide_RT30_WhatsApp852_7036_6284_Quality_FirstGlobal_SupplyFair_PricesStable_Quality_QXMC1TX9X4KM",
+      "https://verify.janoshik.com/tests/229920-Reta_RT30mg_Whatsapp852_4480_1149_Purity_99_Fast_US_DeliveryConsistent_QualityFactory_Prices_AN6QHVTPFS7G",
+      "https://verify.janoshik.com/tests/229921-Reta_RT30_Whatsapp852_9565_8576_High_PurityDirect_SupplierFast_ShippingStable_Supply_FVUET9J2ZZGR",
+      "https://verify.janoshik.com/tests/211260-Tirzepatide_30mg_Global_Supply_Wholesale_Price_Factory_94YHXKENMFL2"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2286,7 +2316,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2297,7 +2327,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/254467-BPC157_Toptier_qualitystable_supplyfast_shipping_4ZF2VV5GX24I",
+      "https://verify.janoshik.com/tests/254463-Retatrutide_10mg_Whatsapp44_7521_802627_VLPZHW34HVG2"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2318,7 +2350,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 9,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2329,7 +2361,16 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/250949-Retatrutide3012202181630_P3SJT682A6B8",
+      "https://verify.janoshik.com/tests/250953-Retatrutide1012202181630_73VE4QXUME87",
+      "https://verify.janoshik.com/tests/214546-GhkCU_100_12202181630_ARR1FHQVLDID",
+      "https://verify.janoshik.com/tests/214558-CJC10IPA10_12202181630_XW6E9QDES5L6",
+      "https://verify.janoshik.com/tests/214504-GLOW70_12202181630_YD2I6IM3RPHB",
+      "https://verify.janoshik.com/tests/214498-KLOW80_12202181630_MZZRRXIZYRDC",
+      "https://verify.janoshik.com/tests/214528-Retatrutide_60mg_12202181630_WEWKKGJ6VWZD",
+      "https://verify.janoshik.com/tests/214594-BPC157_10mg_12202181630_KUCJWBH7M8BE",
+      "https://verify.janoshik.com/tests/214606-Selank_10mg_12202181630_JK45U9V67EYI"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2350,7 +2391,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2361,7 +2402,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": " REPLIED 2026-12-06: colleague already reached out on WhatsApp — quote continuing there.",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/172720-reta20mg_Cocer_PeptidesWhatsApp852_6904_8891_URPY32K52Q71",
+      "https://verify.janoshik.com/tests/169452-cjc_no_dac_10mg_Cocer_PeptidesWhatsApp852_6904_8891_RJ17C8UYZLCS"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2382,7 +2425,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2393,7 +2436,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/200705-Officially_Certified_Peptides_WhatsApp_852_6879_3637_R9G5UZX84PIK"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2414,7 +2458,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2425,7 +2469,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/229033-Retatrutide_RT20_CCCA4NBN4FYK",
+      "https://verify.janoshik.com/tests/229051-TirzepatideTR30_KWEJ4XS3YG2F"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2446,7 +2492,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2457,7 +2503,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/244713-Sample_10_VA8GXH7AATH5"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2478,7 +2525,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2489,7 +2536,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/249670-Ara29010mg_XMJ9YG7Y642H",
+      "https://verify.janoshik.com/tests/249674-eloralintide_10mg_B43TDJVMN9VT"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2510,7 +2559,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2521,7 +2570,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/87708-Klow80HM_peptide_WhatsApp_44_7570_212695_NM2MIPT76X5A",
+      "https://verify.janoshik.com/tests/87710-Tesamorelin_10mg_ZTSDQHENGIJ2"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2542,7 +2593,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2553,7 +2604,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/167347-Tirzepatide_20mg_U3T6A3232NMH"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2574,7 +2626,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2585,7 +2637,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/216429-Retatrutide_20mgRT20_I8VC4IUBI5S6"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2606,7 +2659,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 20,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2617,7 +2670,27 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/214529-Retatrutide_60mg_16837774622_7YY79WPTAV6S",
+      "https://verify.janoshik.com/tests/214541-Motsc_40_16837774622_2V6JT5NZTZ3X",
+      "https://verify.janoshik.com/tests/214547-GhkCU_100_16837774622_7182S9F7PGIH",
+      "https://verify.janoshik.com/tests/214553-NAD_500_16837774622_KBH4JZ8ZZ1JM",
+      "https://verify.janoshik.com/tests/214559-CJC10IPA10_16837774622_XZLT4QDNRIWM",
+      "https://verify.janoshik.com/tests/214565-Bpc10TB10_16837774622_QMV1E7JW9UU2",
+      "https://verify.janoshik.com/tests/214583-PT141_10mg_16837774622_I3JYM4QGC7K3",
+      "https://verify.janoshik.com/tests/214595-BPC157_10mg_16837774622_VTJKKDCHYG7M",
+      "https://verify.janoshik.com/tests/214601-TB500_10mg_16837774622_W2KF37VGIHP2",
+      "https://verify.janoshik.com/tests/214607-Selank_10mg_16837774622_Y83PF4PN81VL",
+      "https://verify.janoshik.com/tests/214613-Semax_10mg_16837774622_14Y3YRDCEHN4",
+      "https://verify.janoshik.com/tests/214475-Tirzepatide_10mg_16837774622_79DDDLZUIYVP",
+      "https://verify.janoshik.com/tests/214481-Tirzepatide_20mg_16837774622_CPYLUG7RUPI1",
+      "https://verify.janoshik.com/tests/214487-Tirzepatide_30mg_16837774622_5CB6E7SJ8KU3",
+      "https://verify.janoshik.com/tests/214493-Tirzepatide_60mg_16837774622_YXQ1T9PZHP8L",
+      "https://verify.janoshik.com/tests/214499-KLOW80_16837774622_A6UBVQ5TQ8EP",
+      "https://verify.janoshik.com/tests/214505-GLOW70_16837774622_NWGJ5XA8DWRJ",
+      "https://verify.janoshik.com/tests/214511-Retatrutide_10mg_16837774622_KYN58VTXXHFM",
+      "https://verify.janoshik.com/tests/214517-Retatrutide_20mg_16837774622_W5PWAVY3NJ8W",
+      "https://verify.janoshik.com/tests/214523-Retatrutide_30mg_16837774622_L4T7QHKCSVXZ"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2638,7 +2711,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 3,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2649,7 +2722,10 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/134408-Tirzepatide_30Mg_TBWUREWWQUCW",
+      "https://verify.janoshik.com/tests/80161-Tesamorelin_5mg_KFD5B6FJ9M6I",
+      "https://verify.janoshik.com/tests/197034-Retat_20MG_NW87BM44TH1A"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2670,7 +2746,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 3,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2681,7 +2757,10 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/240537-pt141_SPM2UM3PJE14",
+      "https://verify.janoshik.com/tests/240536-retatrutide_T9DER5TMKWHA",
+      "https://verify.janoshik.com/tests/237403-tb4_7FXJNAKUER1M"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2702,7 +2781,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2713,7 +2792,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/210951-RT30_Mandy_peptide_factory_supplies_worldwide_BVRS5PDKA6VT"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2734,7 +2814,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2745,7 +2825,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/230680-Sample_1_HRFJMFMUNFQC"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2766,7 +2847,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2777,7 +2858,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/216117-Tirzepatide_20mg_MCR3SFS8PAVT"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2798,7 +2880,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 4,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2809,7 +2891,11 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/227331-RT15_NOVIF_Peptide_Factory_Supplies_Worldwide_CYTG6CUAWSM4",
+      "https://verify.janoshik.com/tests/227329-SM5_NOVIF_Peptide_Factory_Supplies_Worldwide_WM7MSFBXSZYV",
+      "https://verify.janoshik.com/tests/227330-TR20_NOVIF_Peptide_Factory_Supplies_Worldwide_7KT2D9JEV5R2",
+      "https://verify.janoshik.com/tests/227334-MS15_NOVIF_Peptide_Factory_Supplies_Worldwide_6X9RE8XZQA9N"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2830,7 +2916,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 3,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2841,7 +2927,10 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/164479-Primobolan_Enanthate_HZAE56F68HI1",
+      "https://verify.janoshik.com/tests/196751-Sample_1_Q6MEYRD4GES7",
+      "https://verify.janoshik.com/tests/151451-Sample_2_EE4BRHSQZ28U"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2862,7 +2951,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 3,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2873,7 +2962,10 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/216148-MOTSc_10mg_VUWT4FP4TVVG",
+      "https://verify.janoshik.com/tests/254472-CJC1295no_DAC5mgIpamorelin_5mg_HMAL9XK9KKYC",
+      "https://verify.janoshik.com/tests/254476-GHKCU_100mg_5QCUCRLKLA1H"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2894,7 +2986,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2905,7 +2997,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/254452-KLOW80_WhatsApp852_5592_8519_IVDKJTBHL12T",
+      "https://verify.janoshik.com/tests/254455-Tesamorelin_10mg_WhatsApp852_5592_8519_RJ2193587WEZ"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2926,7 +3020,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2937,7 +3031,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/254464-Retatrutide_10mg_Whatsapp852_6310_3121_29G7GR6BMH32",
+      "https://verify.janoshik.com/tests/254468-BPC157_10mg_Whatsapp852_6310_3121_IMA457SU6S1C"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2958,7 +3054,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 4,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -2969,7 +3065,11 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/238816-Sample_1_82D6SQM2GSR2",
+      "https://verify.janoshik.com/tests/238818-Sample_2_MMRSF7LDFTUX",
+      "https://verify.janoshik.com/tests/238820-Sample_3_AGXWYXA5Z4B7",
+      "https://verify.janoshik.com/tests/238822-Sample_4_PF2XMCQR9LWA"
     ],
     "source": "janoshik",
     "reachable": true
@@ -2990,7 +3090,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3001,7 +3101,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/223032-Tizepatide_20mg_WhatsApp_852_5971_0184_VAWYKIBEP8VU",
+      "https://verify.janoshik.com/tests/212978-Retatrutide_20_WhatsApp_852_5971_0184_2FVB2UL4LA87"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3022,7 +3124,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 9,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3033,7 +3135,16 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/250948-Retatrutide3018303180889_Y2MLLFFV3EBM",
+      "https://verify.janoshik.com/tests/250952-Retatrutide1018303180889_QDNAXA2PPJ15",
+      "https://verify.janoshik.com/tests/214551-NAD_500_18303180889_SL7149D9JJDP",
+      "https://verify.janoshik.com/tests/214563-Bpc10TB10_18303180889_A1WTTEADUXB7",
+      "https://verify.janoshik.com/tests/214491-Tirzepatide_60mg_18303180889_TLBZ5E3GGXJE",
+      "https://verify.janoshik.com/tests/214527-Retatrutide_60mg_18303180889_59TYWA2S4I12",
+      "https://verify.janoshik.com/tests/214611-Semax_10mg_18303180889_UE1C3GHZ8E3E",
+      "https://verify.janoshik.com/tests/214497-KLOW80_18303180889_VQUN9D3AVBIC",
+      "https://verify.janoshik.com/tests/214521-Retatrutide_30mg_18303180889_ALETWIB6EFM6"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3054,7 +3165,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3065,7 +3176,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/123809-Tirzepatide_30MG_Wholesale_Global_supply_IK3RE3TKXJ3P"
     ],
     "source": "janoshik",
     "reachable": false
@@ -3086,7 +3198,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3097,7 +3209,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/226450-BPC157_BC5HighQuality_Wholesale_Support_customization_J4LUU8LSXGA4"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3118,7 +3231,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3129,7 +3242,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/221572-GHKCU_100mg_sulanpeptidenet_is_our_only_official_website_EVNJBVV7CLAH",
+      "https://verify.janoshik.com/tests/221573-Retatrutide_20mg_sulanpeptidenet_is_our_only_official_website_1KV4Y5NB3529"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3150,7 +3265,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3161,7 +3276,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/229073-GHKCu_CU50_TTVI4R64MFN3"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3182,7 +3298,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 4,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3193,7 +3309,11 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/249656-retatrutide_20mg_CL2P2DQ4MG28",
+      "https://verify.janoshik.com/tests/249660-epithalon_10mg_DTDJ5MSYY4DI",
+      "https://verify.janoshik.com/tests/249668-Ara29010mg_C8JC8GX3XAWI",
+      "https://verify.janoshik.com/tests/226480-mazdutide10mg_TM14HDMEDBZC"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3214,7 +3334,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3225,7 +3345,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/254471-CJC1295no_DAC5mgIpamorelin_5mg_KFU6BU4DW2NB",
+      "https://verify.janoshik.com/tests/254475-GHKCU_100mg_KIKRUUJIA2UQ"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3246,7 +3368,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3257,7 +3379,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/249671-Ara29010mg_2V5ESI3CYF1U",
+      "https://verify.janoshik.com/tests/249675-eloralintide_10mg_YHYK1HHDZF1Y"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3278,7 +3402,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3289,7 +3413,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/230326-TR30_85255127503_CQM7D5JFJWMZ"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3310,7 +3435,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 3,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3321,7 +3446,10 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/254451-KLOW80_99_Pure_Custom_Made_Global_Express_DJ2L37MZJJY4",
+      "https://verify.janoshik.com/tests/254454-Tesamorelin_10mg_Bulk_Orders_Free_Samples_Included_9U29WBE4RXGQ",
+      "https://verify.janoshik.com/tests/216133-Retatrutide_20mg_VEET2694X1EL"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3342,7 +3470,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3353,7 +3481,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/89403-Tirzepatide_120mg_WBMGCUCL6CRM"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3374,7 +3503,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3385,7 +3514,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/254458-BPC157_5mgTB500_5mg_Whatsapp852_4624_0045_9ZAPI512HUUX",
+      "https://verify.janoshik.com/tests/254461-SS31_10mg_Whatsapp852_4624_0045_PL9PI6LHPBZV"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3406,7 +3537,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3417,7 +3548,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/123419-BB10BPC_5mg_TB_5mg_8VNWREBM4NLI"
     ],
     "source": "janoshik",
     "reachable": false
@@ -3438,7 +3570,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 7,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3449,7 +3581,14 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/242719-Sustanon_YMD595UR4I3W",
+      "https://verify.janoshik.com/tests/242723-Clomid_NKU4GV99ELIA",
+      "https://verify.janoshik.com/tests/242726-Vardenafil_43IAHL3CSM15",
+      "https://verify.janoshik.com/tests/244071-Tirzepatide_1S1M8ZHCWDWR",
+      "https://verify.janoshik.com/tests/244072-Semaglutide_DHK1WXDAPFPX",
+      "https://verify.janoshik.com/tests/244076-Winstrol_715NFGU9KDRJ",
+      "https://verify.janoshik.com/tests/244077-Halotestin_IKTZYVA1HZJ6"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3470,7 +3609,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3481,7 +3620,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/248761-Retatrutide_pen_30mg_924W6UEWQX48",
+      "https://verify.janoshik.com/tests/248765-GHKCu_pen_100mg_84TA8EKLDS2I"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3502,7 +3643,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3513,7 +3654,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/237410-Eloralintide_5mg_WHCGW2HK4DT1"
     ],
     "source": "janoshik",
     "reachable": false
@@ -3534,7 +3676,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 3,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3545,7 +3687,10 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/252483-Retatrutide_100mg_Pen_3ml_of_solution_see_comments_5J82XMC7K183",
+      "https://verify.janoshik.com/tests/238148-Retatrutide_50mg_Calibre_E6Z4QUJU7DSR",
+      "https://verify.janoshik.com/tests/238149-Klow_80mg_GHKCUBPC157TB4KPV_27TA1SPPUHMR"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3566,7 +3711,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 3,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3577,7 +3722,10 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/242664-GLP3R_30mg_DNWXGH4IL1IR",
+      "https://verify.janoshik.com/tests/242665-GLP3R_60mg_5S37KMBU563T",
+      "https://verify.janoshik.com/tests/242671-Dual_Chamber_Tesamorelin_Cartridge_4Y5TT9DQY2V6"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3598,7 +3746,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3609,7 +3757,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/210643-Tirzepatide_10mg_YAF8JXM97SLS"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3630,7 +3779,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3641,7 +3790,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/211414-Retatrutide_30mg_RT30_WhatsApp852_6567_0922_3QAAJG39ZB2X"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3662,7 +3812,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3673,7 +3823,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/171262-Tirzepatide_15mgTR15_RTBDCUQ5DL6T"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3694,7 +3845,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3705,7 +3856,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/171207-Tirzepatide_30mgTR30_SF7Y5EUJ9Q2N",
+      "https://verify.janoshik.com/tests/171215-Retatrutide_30mgRT30_VEYD2QSTY48Y"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3726,7 +3879,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3737,7 +3890,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/101176-GLP3RT_20mg_KD46UNDLFB2U"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3758,7 +3912,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 7,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3769,7 +3923,14 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/79432-Retatrutide_20mg_Shipping_to_US_Canada_6JSFMTXBIQYF",
+      "https://verify.janoshik.com/tests/247059-Eloralintide_10mg_ZQMG96K6YEI7",
+      "https://verify.janoshik.com/tests/225805-RetatrutideCagrilintide_5mg5mg_RKRK3R67IQJX",
+      "https://verify.janoshik.com/tests/225807-NMM_Complex_NAD_MOTSC_5AM1Q_42RIWSDYRRD7",
+      "https://verify.janoshik.com/tests/225809-CJC1295_No_DAC_Ipamorelin_10mg10mg_F95F8EP9KQXE",
+      "https://verify.janoshik.com/tests/223610-Tesamorelin_Ipamorelin_11mg6mg_HYH2WK7NZDZX",
+      "https://verify.janoshik.com/tests/223612-GHKCu_100mg_ZWQXJBS5N7FT"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3790,7 +3951,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3801,7 +3962,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/236615-Sample_5_L64QHSMZ8TV9"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3822,7 +3984,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 2,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3833,7 +3995,9 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": " Email HELD: address is from related wtwpeptide.com, not verifiably wtwtechnology.com — quarantined pending manual confirmation.",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/169296-Reta_10mg_RT10_8P7RT8WPE829",
+      "https://verify.janoshik.com/tests/169300-Tirze_10mgTR10_6YDUILNDAEAQ"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3854,7 +4018,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3865,7 +4029,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/211396-Tirzepatide_30mg_TR30_WhatsApp852_6618_9298_U4ZRHHSJM1M8"
     ],
     "source": "janoshik",
     "reachable": true
@@ -3886,7 +4051,7 @@ globalThis.RETATRUTIDE_DATA = [
     "wechat": "",
     "certs": "",
     "purity": "",
-    "test_count": 0,
+    "test_count": 1,
     "shipping_notes": "",
     "payment": "",
     "batch_group": "",
@@ -3897,7 +4062,8 @@ globalThis.RETATRUTIDE_DATA = [
     "outreach_status": "no_form",
     "outreach_detail": "",
     "source_urls": [
-      "https://public.janoshik.com/"
+      "https://public.janoshik.com/",
+      "https://verify.janoshik.com/tests/237553-Retatrutide_30mg_RT30_Y64USMPUDFQC"
     ],
     "source": "janoshik",
     "reachable": true
