@@ -25,7 +25,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Semaglutide, Tirzepatide, BPC-157, TB-500, Tesamorelin, Cagrilintide, GHK-Cu, NAD+, Glutathione, MOTS-c, Ipamorelin, LL-37, AOD-9604, Oxytocin Acetate, SNAP-8, Hyaluronic Acid, KLOW Blend, BAC Water",
     "notes": "Active conversation 2026-07-24. Quoted ¥1,730 (60mg×10 vials delivered Suzhou). Asked for COA/HPLC-MS. Has Janoshik test 157288 (RT20, 99.87%). Shenzhen address, card payments, real COA library. Waiting on batch COA for 60mg. Linked contact: novapeptide.shop uses the same publicly listed WhatsApp number (+86 191 0324 5495); relationship/ownership unverified.",
     "outreach_status": "contacted",
-    "outreach_detail": "Active — in discussion",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.aurobiopeptide.com/",
       "https://www.aurobiopeptide.com/shop/",
@@ -60,8 +60,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[raw powder/API] Peptide synthesis specialist. Retatrutide TFA product page with full sequence and PEG2000 modification disclosed. Also offers custom peptide synthesis, ELISA kits, fluorescent labeling. Supports mg to kg scale. QQ and WeChat customer service.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.apeptides.com/h-nd-4448.html",
       "https://www.apeptides.com/h-col-106.html",
@@ -120,8 +120,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[raw powder/API] Import/export trading company specializing in chemical intermediates, steroids, pharmaceutical intermediates. Retatrutide listed on LookChem product page with min order 1g.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.belugachem.com",
       "https://baijingchem.lookchem.com"
@@ -151,8 +151,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[raw powder/API] Research chemicals, APIs, and intermediates supplier. Retatrutide listed as Cat# BCP49767 CAS 2381089-83-2 on homepage product grid. Dedicated product page (https://www.biochempartner.com/BCP49767/retatrutide.html) returns 404. Website appears somewhat dated with placeholder text in nav. Products for research use only disclaimer present.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.biochempartner.com/",
       "https://www.biochempartner.com/about/contact-us"
@@ -390,8 +390,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[custom synthesis/CDMO] Manufacturer (Business Type: Manufacturers on LookChem). Integrated R&D, manufacturing and sales of APIs, intermediates and cosmetic ingredients. Retatrutide API with 99.1% purity per COA (HPLC). Product form: raw peptide API powder. Also offers CDMO services with 1,500 sqm R&D center. Own site shows peptide building blocks (Fmoc-protected amino acids) not Retatrutide specifically. Elly confirmed no domestic China sales.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://JuntaiPharmaceutical.lookchem.com/products/CasNo-2381089-83-2-Retatrutide-37784390.html",
       "https://www.h2opharm.com"
@@ -422,7 +422,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "[raw powder/API] 10+ year export experience. Supplier/trader with partner factories — not a self-owned manufacturer per FAQ. Retatrutide offered as bulk API (≥98% purity, COA downloadable) and lyophilized vials (≥99% purity, 5/10/15/20/30mg). Full specification table with purity, endotoxin, residual solvents. Sequence disclosed. 24-month shelf life. Contact form submitted 2026-07-23 inquiring about 30mg vials or larger format. Sells lyophilized vials at 5/10/15/20/30mg — confirmed vial format supplier. Has downloadable COA on product page. Dalian-based, info@handomchemicals.com, +86 1599858453...",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted — waiting on reply",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.handomchemicals.com/retatrutide-product/",
       "https://www.handomchemicals.com/retatrutide-lyophilized-powder-product/",
@@ -524,8 +524,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[raw powder/API] Specializes in herb extracts and biochemical research materials. Retatrutide listed at 99% purity (HPLC), lyophilized powder, CAS 2592008-21-0. Also sells Semaglutide. Research-grade only — explicitly not for human use. Company also has VR showroom.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.hlextract.com/raw-materials-for-biochemical-research/retatrutide.html",
       "https://www.hlextract.com/contact-us",
@@ -592,8 +592,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "Tirzepatide, Semaglutide, MOTS-C, BPC157, TB500, NAD+, BBG70, KLOW80, Tesamorelin, GHK-CU, BB10, Ipamorelin, KPV, DSIP, KissPeptin-10, Epithalon, PT-141, IG01, Snap8, CJC-1295, CP10, Selank, and more",
     "notes": "China manufacturer (Hangzhou). UK (+44) and HK (+852) WhatsApp numbers. All Gmail contacts. Crypto-only payments. Research chemical disclaimer. Only site with fully transparent public pricing.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.hpebio.com/",
       "https://www.hpebio.com/products/retatrutide-5mg.html",
@@ -629,8 +629,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "Semaglutide (SM), Tirzepatide (TR), Cagrilintide (CGL), Mazdutide (MZD)",
     "notes": "Products use coded names (RT=retatrutide). Chinese Wukong CMS platform. Research chemical disclaimer. Also uses HSpeptides@gmail.com as secondary contact. All prices via direct inquiry only.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.hspeptides.com/",
       "https://www.hspeptides.com/pro_58171873.html",
@@ -666,8 +666,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "Tirzepatide (Tirze), Semaglutide (Sema), MT2, and 3 other unlabeled products under HUAGONGPIN category",
     "notes": "Minimal CMS site with leftover demo content from 2018. No pricing, no e-commerce, no certs claimed. Contact only via Gmail and HK WhatsApp. Yiwu, Zhejiang-based. Low-effort site maintenance.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://htraresearch.cn/",
       "https://htraresearch.cn/product/html/?141.html",
@@ -735,8 +735,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[raw powder/API] Trading company since 2009 (15+ years) focusing on APIs & intermediates, building blocks, reference compounds. Retatrutide listing claims 'Real manufacturer' with US/Canada warehouse. Product form: bulk raw peptide powder. 3000+ supplied products. More of a chemical distribution company than a peptide specialist.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://Huarong01.lookchem.com/products/CasNo-2381089-83-2-GIPR-GLP-1R-GCGR-Retatrutide-2381089-83-2-Delivery-from-our-warehouse-at-USA-Canada---Real-manufacturer-31288939.html",
       "https://www.huarongpharm.com"
@@ -766,8 +766,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "Cagrilin (Cagrilintide), GLOW (BBG70), KLOW (KL80), Tirz (Tirzepatide), Peptide raw materials, Custom peptides",
     "notes": "WordPress/WooCommerce site with Avada theme. China-based manufacturer claiming 5+ years exp. Site author 'innopeptideguanliyuan' (管理员 = admin in Chinese). Also operates under Qingli Peptide brand (info@qinglipeptide.com / +852 4748 8025). No Telegram/WeChat. US-focused branding despite China base. Additional WhatsApp numbers: +852 4748 1920, +852 4748 8025, +1 334 370 3454.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://innopeptide.com/",
       "https://innopeptide.com/product/reta/",
@@ -928,8 +928,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "tirzepatide (LP2-T), semaglutide, retatrutide not found, BPC-157, TB-500, NAD+, MOTS-C, ipamorelin, sermorelin, tesamorelin, GHK-Cu, SS-31, LP3-R",
     "notes": "US retail vendor, no retatrutide in catalog. Sells rebranded GLP-1s as 'LP2-T' (tirzepatide), 'LP3-R' (retatrutide-analog? — no retatrutide search results found). Claims 6X testing. Requires account registration to view full catalog.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://licensedpeptides.com/",
       "https://licensedpeptides.com/?s=retatrutide&post_type=product",
@@ -1060,8 +1060,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "tirzepatide, semaglutide, MOTS-c, BPC 157, TB500, NAD+, blend peptides (BBKG80, KLOW80, GLOW70)",
     "notes": "Established 2014. China-based manufacturer with own R&D and production line. Exports 80% to Europe, also Russia, US, UK, Czech Republic, Netherlands, Australia. Multiple Gmail addresses and HK/UK WhatsApp numbers. Mandy is one of the better-established China peptide suppliers in this batch.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://www.mandybio.com/",
       "https://www.mandybio.com/products/retatrutide-5mg.html",
@@ -1323,8 +1323,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "NAD+, BPC-157/TB-500 blend, tirzepatide, SS-31, epithalon, cerebrolysin, dihexa, DSIP, IGF-1 LR3, kisspeptin, KLOW 80, melanotan 2, MOTS-C, bacteriostatic water",
     "notes": "UK-only premium peptide vendor. Claims >99% assay purity. Each product dispatched with batch-specific CoA. High-quality site design with pen-based NAD+ kit as flagship product. Not relevant for China-based buyer.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://ouropeptides.com/",
       "https://ouropeptides.com/contact-us/",
@@ -1515,8 +1515,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "tirzepatide, semaglutide, cagrilintide, mazdutide, survodutide, BPC-157, TB-500, HGH, HCG, GHK-Cu, AOD-9604, SLU-PP-332, NAD+, PT-141, melanotan 1&2, ipamorelin, CJC-1295, MOTS-C, epithalon, thymosin alpha-1, sermorelin, IGF-1 LR3, IGF-DES, SS-31, kisspeptin-10, 5-amino-1MQ, oxytocin, hexarelin, HMG, DSIP, GHRP-2/6, LL-37, KPV, VIP, pinealon, PNC-27, semax, selank, dermorphin, Lipo-C, glutathione, snap-8, cerebrolysin, thymalin, ara-290, BAC water",
     "notes": "China-based peptide factory (est. 2019). 3500m² production space, 11 production lines, 100+ stable cooperation companies. Two contact reps: Lisa Peng (Sales Manager, WA +852 67392798, Discord: lisarayshinepeptide) and Madeline Li (WA +852 5649 3372, Discord: madelinepeptide). Claims full refund for quality problems, resend for shipping issues. Accepts TT/BTC/USDT with full refund guarantee. Product page shows COA/HPLC lab test images. Strongest match for China-based buyer — domestic factory with international shipping capability.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://rayshine-peptide.com/",
       "https://rayshine-peptide.com/ProDetail.aspx?ProId=135",
@@ -1807,8 +1807,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "",
     "notes": "[finished vials + bulk] Chemical R&D/trading company. Pharmaceutical raw materials, intermediates, plant extracts. Retatrutide listing as lyophilized peptide powder 99% purity in finished vial sizes (5mg/10mg/15mg/30mg). Product form: both raw bulk powder AND pre-measured finished vials. US warehouse stock available. Claims 20 years industry experience.",
-    "outreach_status": "no_form",
-    "outreach_detail": "Direct contact available",
+    "outreach_status": "contacted",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [
       "https://mingqichem.lookchem.com/products/CasNo-2381089-83-2-US-Warehouse-Retatrutide-Lyophilized-Peptide-Powder-99-Purity-5mg-10mg-15mg-30mg-Delivery-time-4days-37001540.html",
       "http://mingqichem.lookchem.com"
@@ -2166,7 +2166,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Semaglutide, Tirzepatide, Semaglutide, Oseltamivir, Terbutaline, Olopatadine, Bremelanotide (PT-141), various APIs and intermediates",
     "notes": "Previous order received, product quality confirmed. 11467 listing published under Chongqing Zhixia Chemical (est. 2022, legal rep 'ALLEN', reg cap 50万). Listing also mentions 'Nanjing Chenruisheng Biopharm Tech'. Current contact: 胡益勇 (Hu Yiyong) on WeChat (ThatisLife-9). User confirmed 15360676961 matches the WeChat contact on file. Previous order quality confirmed. Waiting for response.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted — waiting on reply",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. Phone/WhatsApp/WeChat +86 18801106443 given.",
     "source_urls": [],
     "source": "previous_order_2025_or_earlier",
     "reachable": true
