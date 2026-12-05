@@ -3686,7 +3686,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik context; Form: contact-us CF7 (no captcha)",
     "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_detail": " AUTO-REPLY 2026-12-05: Dutch retail shop (anabolen.org), iDEAL/Bancontact/Klarna/Bitcoin, same-day dispatch before 13:00; WhatsApp wa.me/message/PRJHSLSQOOMCD1. No personal reply yet.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/242719-Sustanon_YMD595UR4I3W",
