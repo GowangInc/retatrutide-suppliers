@@ -30,7 +30,8 @@ for (const s of data) {
       updated++;
       s.outreach_status = 'contacted';
       s.last_updated = now;
-      s.outreach_detail = `Contacted ${today} (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).`;
+      const note = `Contacted ${today} (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).`;
+      s.outreach_detail = s.outreach_detail ? note + ' ' + s.outreach_detail : note;
     }
   } else {
     missing.push(s.domain);
