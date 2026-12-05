@@ -3137,7 +3137,7 @@ globalThis.RETATRUTIDE_DATA = [
     "location_evidence": "Janoshik registry source 2026-12-05",
     "china_based": null,
     "ships_to_china": null,
-    "prices": "Retatrutide 60mg 99.547%: $391.92/vial, 10-vial kit $313.54 (≈$31.4/vial). GHK-Cu: no 60mg — 50mg $30.92/kit $24.74, 100mg $51.92/kit $41.54.",
+    "prices": "Retatrutide 60mg 99.547%: 10-vial pack $391.92 ($39.19/vial); crypto (−20%) $313.54/pack. GHK-Cu: no 60mg — 50mg pack $30.92 (crypto $24.74), 100mg pack $51.92 (crypto $41.54). Volume discounts: 5% ≥$1k, 8% ≥$2k, 10% ≥$5k.",
     "price_notes": "",
     "moq": "",
     "email": "support@qscpeptidology.com",
