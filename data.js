@@ -702,7 +702,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Tirzepatide (Tirz 10mg), BPC-157 10mg, and full product catalog across multiple categories",
     "notes": "Guangzhou-based manufacturer claiming since 2006. 4600+ customers and 35+ IP claimed. Multiple HK (+852) and UK (+44) WhatsApp numbers. adminbuy.cn CMS template. No e-commerce. Research chemical disclaimer.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). BOUNCED 2026-12-05: spam-rejected by their MX (554 5.7.1 mx2.yunyou.top).",
     "source_urls": [
       "https://www.huahepeptide.com/",
       "https://www.huahepeptide.com/?about/",
@@ -929,7 +929,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "tirzepatide (LP2-T), semaglutide, retatrutide not found, BPC-157, TB-500, NAD+, MOTS-C, ipamorelin, sermorelin, tesamorelin, GHK-Cu, SS-31, LP3-R",
     "notes": "US retail vendor, no retatrutide in catalog. Sells rebranded GLP-1s as 'LP2-T' (tirzepatide), 'LP3-R' (retatrutide-analog? — no retatrutide search results found). Claims 6X testing. Requires account registration to view full catalog.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). Auto-reply received 2026-12-05 (no human reply yet).",
     "source_urls": [
       "https://licensedpeptides.com/",
       "https://licensedpeptides.com/?s=retatrutide&post_type=product",
