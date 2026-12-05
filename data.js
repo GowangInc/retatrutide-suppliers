@@ -3443,14 +3443,14 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik CJC #254471, GHK-CU100 #254475; phone +447394750415; Form: contact-us Elementor AJAX (no captcha)",
     "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_detail": " BOUNCED 2026-12-06: verpe@verpep.com rejected 550 5.1.1 user does not exist. Fallback: CAPTCHA-free Elementor contact form (form_fields[name,email,message] → admin-ajax.php) or WhatsApp wa.me links.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/254471-CJC1295no_DAC5mgIpamorelin_5mg_KFU6BU4DW2NB",
       "https://verify.janoshik.com/tests/254475-GHKCU_100mg_KIKRUUJIA2UQ"
     ],
     "source": "janoshik",
-    "reachable": true,
+    "reachable": false,
     "last_updated": "2026-12-06"
   },
   {
