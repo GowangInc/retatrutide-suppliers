@@ -630,7 +630,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Semaglutide (SM), Tirzepatide (TR), Cagrilintide (CGL), Mazdutide (MZD)",
     "notes": "Products use coded names (RT=retatrutide). Chinese Wukong CMS platform. Research chemical disclaimer. Also uses HSpeptides@gmail.com as secondary contact. All prices via direct inquiry only.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (Helia, WhatsApp +852 4664 2195): Retatrutide 60mg $300 + GHK-Cu 50mg $30 + shipping $60 = $390 total; ~1 week to Thailand; crypto/bank/Alipay/Western Union; price list + test reports attached to reply.",
     "source_urls": [
       "https://www.hspeptides.com/",
       "https://www.hspeptides.com/pro_58171873.html",
