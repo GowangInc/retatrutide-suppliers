@@ -3831,7 +3831,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Domain dead; related wtwpeptide.com publishes this contact (WhatsApp +85293719851); wtwpep.com lists li2449822746@gmail.com; No form",
     "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_detail": " Email HELD: address is from related wtwpeptide.com, not verifiably wtwtechnology.com — quarantined pending manual confirmation.",
     "source_urls": [
       "https://public.janoshik.com/"
     ],
