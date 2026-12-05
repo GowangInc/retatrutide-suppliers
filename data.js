@@ -2267,7 +2267,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2299,7 +2299,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2331,7 +2331,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2359,11 +2359,11 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik reta20mg #172720; Form: contact-us.html Mautic form (no captcha)",
     "outreach_status": "no_form",
-    "outreach_detail": "",
+    "outreach_detail": " REPLIED 2026-12-06: colleague already reached out on WhatsApp — quote continuing there.",
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2395,7 +2395,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2427,7 +2427,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2459,7 +2459,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2491,7 +2491,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2523,7 +2523,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2555,7 +2555,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2587,7 +2587,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2619,7 +2619,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2651,7 +2651,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2683,7 +2683,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2715,7 +2715,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2747,7 +2747,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2779,7 +2779,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2811,7 +2811,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2843,7 +2843,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2875,7 +2875,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2907,7 +2907,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2939,7 +2939,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -2971,7 +2971,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3003,7 +3003,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3035,7 +3035,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3067,7 +3067,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": false
   },
   {
@@ -3099,7 +3099,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3131,7 +3131,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3163,7 +3163,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3195,7 +3195,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3227,7 +3227,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3259,7 +3259,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3291,7 +3291,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3323,7 +3323,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3355,7 +3355,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3387,7 +3387,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3419,7 +3419,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": false
   },
   {
@@ -3451,7 +3451,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3483,7 +3483,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3515,7 +3515,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": false
   },
   {
@@ -3547,7 +3547,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3579,7 +3579,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3611,7 +3611,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3643,7 +3643,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3675,7 +3675,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3707,7 +3707,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3739,7 +3739,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3771,7 +3771,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3803,7 +3803,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3835,7 +3835,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3867,7 +3867,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   },
   {
@@ -3899,7 +3899,7 @@ globalThis.RETATRUTIDE_DATA = [
     "source_urls": [
       "https://public.janoshik.com/"
     ],
-    "source": "janoshik-2026-12-05",
+    "source": "janoshik",
     "reachable": true
   }
 ];
