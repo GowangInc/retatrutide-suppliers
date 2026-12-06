@@ -3319,7 +3319,7 @@ globalThis.RETATRUTIDE_DATA = [
     "location_evidence": "Janoshik registry source 2026-12-05",
     "china_based": null,
     "ships_to_china": null,
-    "prices": "",
+    "prices": "Retatrutide 60mg $280/10-vial kit; GHK-Cu 50mg $30/kit; GHK-Cu 100mg $40/kit. Shipping to Thailand $60 (up to 5 boxes, +$20 per additional 5), ~10 days.",
     "price_notes": "",
     "moq": "",
     "email": "sales@sulanpeptide.net",
@@ -3337,7 +3337,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik RT20 #221573, GHK-CU100 #221572; Form: contact /api/contact (no captcha, honeypots)",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-06 (sales@sulanpeptide.net): RT60 $280/kit, CU50 $30, CU100 $40; shipping $60 up to 5 boxes (+$20/extra 5), ~10 days. NOT stated: payment methods, batch COA/HPLC-MS, MOQ, customs treatment.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/221572-GHKCU_100mg_sulanpeptidenet_is_our_only_official_website_EVNJBVV7CLAH",
@@ -3345,7 +3345,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-06T14:01:23.000Z"
   },
   {
     "domain": "topxpeptide.com",
