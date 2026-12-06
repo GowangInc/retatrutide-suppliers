@@ -117,10 +117,11 @@
     const provenance = reta ? (supplier.source === 'janoshik' ? 'Janoshik registry' : supplier.source === 'discovery' ? 'Supplier discovery' : 'Research record') : (supplier.source_type === 'marketplace' ? 'Marketplace listing' : 'Supplier website');
     top.append(node('span', `NO. ${String(index + 1).padStart(2, '0')}`, 'record-number'), node('span', provenance, 'record-source'));
     card.append(top, node('h3', supplier.company || supplier.domain));
+    const hasSite = /^([a-z0-9-]+\.)+[a-z]{2,}$/i.test(supplier.domain);
     const location = node('p', supplier.location || 'Location not recorded', `record-location${reta ? ' compact-text' : ''}`);
     location.title = supplier.location || '';
     card.append(location);
-    if (reta) {
+    if (reta && hasSite) {
       const domain = link(supplier.domain, `https://${supplier.domain}`);
       if (domain) { domain.className = 'record-domain'; card.append(domain); }
     }
@@ -179,7 +180,7 @@
     if (reta) card.append(workingNotes(supplier, index));
     const footer = node('div', undefined, 'record-footer');
     const sources = node('div', undefined, 'source-links');
-    addLinks(sources, reta ? [{label:'Supplier website', url:`https://${supplier.domain}`}] : supplier.sources);
+    addLinks(sources, reta && hasSite ? [{label:'Supplier website', url:`https://${supplier.domain}`}] : supplier.sources);
     footer.append(sources, node('span', reta ? 'RESEARCH RECORD' : 'PUBLIC SOURCE'));
     card.append(footer);
     return card;

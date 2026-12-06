@@ -4195,7 +4195,7 @@ globalThis.RETATRUTIDE_DATA = [
     "company": "Zorfoma",
     "location": "",
     "location_evidence": "Contact channel not on file — quote relayed by Nicholas 2026-12-06",
-    "china_based": true,
+    "china_based": null,
     "ships_to_china": null,
     "prices": "Retatrutide 60mg*10vials $348; GHK-Cu 50mg*10vials $30; GHK-Cu 100mg*10vials $62. Freight: $42 first 0.5kg + $12 per next 0.5kg; ~10-15 days.",
     "price_notes": "MOQ 10 vials. Payment BTC/USDT only.",
