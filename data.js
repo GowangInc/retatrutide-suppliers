@@ -25,7 +25,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Semaglutide, Tirzepatide, BPC-157, TB-500, Tesamorelin, Cagrilintide, GHK-Cu, NAD+, Glutathione, MOTS-c, Ipamorelin, LL-37, AOD-9604, Oxytocin Acetate, SNAP-8, Hyaluronic Acid, KLOW Blend, BAC Water",
     "notes": "Active conversation 2026-07-24. Quoted ¥1,730 (60mg×10 vials delivered Suzhou). Asked for COA/HPLC-MS. Has Janoshik test 157288 (RT20, 99.87%). Shenzhen address, card payments, real COA library. Waiting on batch COA for 60mg. Linked contact: novapeptide.shop uses the same publicly listed WhatsApp number (+86 191 0324 5495); relationship/ownership unverified.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). NOTE: received the original inquiry twice (mail-system retry on our side) — harmless but duplicate. 2026-12-05 final reconciliation: 42 originals dispatched (40 delivered, huahepeptide+vicopeptide bounced), 18 correction follow-ups dispatched (vicopeptide bounce expected).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). NOTE: received the original inquiry twice (mail-system retry on our side) — harmless but duplicate. 2026-12-05 final reconciliation: 42 originals dispatched (40 delivered, huahepeptide+vicopeptide bounced), 18 correction follow-ups dispatched (vicopeptide bounce expected). REPLIED 2026-12-06 (sales@aurobiopeptide.com): empty body (quoted original only) — no prices. WhatsApp follow-up candidate.",
     "source_urls": [
       "https://www.aurobiopeptide.com/",
       "https://www.aurobiopeptide.com/shop/",
@@ -37,7 +37,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T14:46:31.000Z"
+    "last_updated": "2026-12-06T03:47:13.000Z"
   },
   {
     "domain": "apeptides.com",
