@@ -4198,7 +4198,7 @@ globalThis.RETATRUTIDE_DATA = [
     "china_based": null,
     "ships_to_china": null,
     "prices": "Retatrutide 60mg*10vials $348; GHK-Cu 50mg*10vials $30; GHK-Cu 100mg*10vials $62. Freight: $42 first 0.5kg + $12 per next 0.5kg; ~10-15 days.",
-    "price_notes": "MOQ 10 vials. Payment BTC/USDT only.",
+    "price_notes": "Reta 60mg kit $348 + GHK-Cu 50mg kit $30 = $378 goods before freight. Packed weight not supplied: totals $420/$432/$444 at the $42/first-0.5kg + $12/next-0.5kg brackets depending on final weight. MOQ 10 vials. Payment BTC/USDT only.",
     "moq": "10 vials",
     "email": "",
     "whatsapp": "",
