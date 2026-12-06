@@ -3406,7 +3406,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Shopify; newsletter form only; No form",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). REPLIED 2026-12-06 (Rachel, rachel@uwa-biotech.com): asked \"Are you Chinese?\" — replied 2026-12-06 re-asking for quote in EN/CN; no prices yet.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/249656-retatrutide_20mg_CL2P2DQ4MG28",
