@@ -3969,7 +3969,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "JS shell site; login redirect; Janoshik RT30 #171215; No form",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). REPLIED 2026-12-06 (Becky Mia): WhatsApp +852 4457 8393 for full details — no quote yet.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/171207-Tirzepatide_30mgTR30_SF7Y5EUJ9Q2N",
@@ -3977,7 +3977,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T20:00:51.688Z"
+    "last_updated": "2026-12-06T07:27:18.000Z"
   },
   {
     "domain": "maximumpeps.com",
