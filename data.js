@@ -3416,7 +3416,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-05T17:55:48.000Z"
   },
   {
     "domain": "verpep.com",
@@ -3908,7 +3908,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:54:13.614Z"
+    "last_updated": "2026-12-06T01:12:48.000Z"
   },
   {
     "domain": "kangpeptide.com",
