@@ -2359,7 +2359,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik RT30 reports #229919-229921; claims 3-7 day US delivery; Form: contact-us (addtop.asp, no captcha)",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). REPLIED 2026-12-06 (AGood, agoodpeptides@gmail.com): asked if buyer is Chinese — factual reply sent 2026-12-06T11:44Z re-requesting quote; no prices yet.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/229919-Retatrutide_RT30_WhatsApp852_7036_6284_Quality_FirstGlobal_SupplyFair_PricesStable_Quality_QXMC1TX9X4KM",
@@ -2369,7 +2369,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-06T11:43:36.000Z"
   },
   {
     "domain": "apeptix.com",
