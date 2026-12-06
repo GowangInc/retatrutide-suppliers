@@ -180,7 +180,7 @@
     if (reta) card.append(workingNotes(supplier, index));
     const footer = node('div', undefined, 'record-footer');
     const sources = node('div', undefined, 'source-links');
-    addLinks(sources, reta && hasSite ? [{label:'Supplier website', url:`https://${supplier.domain}`}] : supplier.sources);
+    addLinks(sources, reta && hasSite ? [{label:'Supplier website', url:`https://${supplier.domain}`}] : (supplier.sources || []));
     footer.append(sources, node('span', reta ? 'RESEARCH RECORD' : 'PUBLIC SOURCE'));
     card.append(footer);
     return card;
