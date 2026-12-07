@@ -652,8 +652,8 @@ globalThis.RETATRUTIDE_DATA = [
     "batch_group": "",
     "other_products": "Semaglutide (SM), Tirzepatide (TR), Cagrilintide (CGL), Mazdutide (MZD)",
     "notes": "Products use coded names (RT=retatrutide). Chinese Wukong CMS platform. Research chemical disclaimer. Also uses HSpeptides@gmail.com as secondary contact. All prices via direct inquiry only.",
-    "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (Helia, WhatsApp +852 4664 2195): Retatrutide 60mg $300 + GHK-Cu 50mg $30 + shipping $60 = $390 total; ~1 week to Thailand; crypto/bank/Alipay/Western Union; price list + test reports attached to reply. Price list PDF verified: kit pricing as above. Test reports attached; accepts self-inspection. NOTE: $60 shipping quote does not state customs treatment — landed cost to Thailand may add duties/clearance on top of $390.",
+    "outreach_status": "ordered",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (Helia, WhatsApp +852 4664 2195): Retatrutide 60mg $300 + GHK-Cu 50mg $30 + shipping $60 = $390 total; ~1 week to Thailand; crypto/bank/Alipay/Western Union; price list + test reports attached to reply. Price list PDF verified: kit pricing as above. Test reports attached; accepts self-inspection. NOTE: $60 shipping quote does not state customs treatment — landed cost to Thailand may add duties/clearance on top of $390. ORDER PLACED 2026-12-07 with HsPeptides (Helia): RT60 + CU50 kits at quoted terms; supplier confirmed duties-included shipping; transit ~1 week. Package photo and tracking to be shared in-thread.",
     "source_urls": [
       "https://www.hspeptides.com/",
       "https://www.hspeptides.com/pro_58171873.html",
