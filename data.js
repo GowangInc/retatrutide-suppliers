@@ -612,7 +612,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "Tirzepatide, Semaglutide, MOTS-C, BPC157, TB500, NAD+, BBG70, KLOW80, Tesamorelin, GHK-CU, BB10, Ipamorelin, KPV, DSIP, KissPeptin-10, Epithalon, PT-141, IG01, Snap8, CJC-1295, CP10, Selank, and more",
     "notes": "China manufacturer (Hangzhou). UK (+44) and HK (+852) WhatsApp numbers. All Gmail contacts. Crypto-only payments. Research chemical disclaimer. Only site with fully transparent public pricing.",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (Yvette, WhatsApp +447514450014): RT60 $210/10-vial kit + CU50 $30 from price list xlsx. Ships to Thailand ONLY if buyer handles customs clearance themselves (no transport method on their side); shipping cost/time not stated.",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-05 (Yvette, WhatsApp +447514450014): RT60 $210/10-vial kit + CU50 $30 from price list xlsx. Ships to Thailand ONLY if buyer handles customs clearance themselves (no transport method on their side); shipping cost/time not stated. FOLLOW-UP SENT 2026-12-07 (email moczomagrann@gmail.com — Nicholas has no WhatsApp access): asked what self-clearing Thai customs costs or agent option; ready to order RT60+CU50 if landed reasonable.",
     "source_urls": [
       "https://www.hpebio.com/",
       "https://www.hpebio.com/products/retatrutide-5mg.html",
@@ -628,7 +628,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T16:27:07.000Z"
+    "last_updated": "2026-12-07T01:17:06.762Z"
   },
   {
     "domain": "hspeptides.com",
@@ -3337,7 +3337,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik RT20 #221573, GHK-CU100 #221572; Form: contact /api/contact (no captcha, honeypots)",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-06 (sales@sulanpeptide.net): RT60 $280/kit, CU50 $30, CU100 $40 (strength unconfirmed — email labels it 50mg); $370 total covers the original two kits; freight $60 covers up to 5 boxes (+$20/extra 5), ~10 days. NOT stated: payment methods, batch COA/HPLC-MS, MOQ, customs treatment.",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). QUOTED 2026-12-06 (sales@sulanpeptide.net): RT60 $280/kit, CU50 $30, CU100 $40 (strength unconfirmed — email labels it 50mg); $370 total covers the original two kits; freight $60 covers up to 5 boxes (+$20/extra 5), ~10 days. NOT stated: payment methods, batch COA/HPLC-MS, MOQ, customs treatment. FOLLOW-UP SENT 2026-12-07: asked payment (Alipay/WeChat?), batch COA+HPLC-MS for RT60/CU50 lots, customs treatment of $60, two-kit total.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/221572-GHKCU_100mg_sulanpeptidenet_is_our_only_official_website_EVNJBVV7CLAH",
@@ -3345,7 +3345,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-06T14:01:23.000Z"
+    "last_updated": "2026-12-07T01:17:06.762Z"
   },
   {
     "domain": "topxpeptide.com",
