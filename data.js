@@ -3726,7 +3726,7 @@ globalThis.RETATRUTIDE_DATA = [
     "other_products": "",
     "notes": "Janoshik Reta pen 30mg #248761, GHK-Cu pen 100mg #248765; Form: en/contact Supabase fn — Turnstile",
     "outreach_status": "contacted",
-    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published).",
+    "outreach_detail": "Contacted 2026-12-05 (email from nicholas@gowang.cloud): current price Retatrutide 60 mg vials + GHK-Cu 60 mg vials, shipping time to Thailand, MOQ, Alipay/WeChat Pay, COA/HPLC-MS. WhatsApp/WeChat contact on file (not published). REPLIED 2026-12-06 (info@arionpeptides.com): no Reta 60mg (only 10mg vials, 10/30mg pens), no GHK-Cu 60mg (only 100mg pen) — not viable.",
     "source_urls": [
       "https://public.janoshik.com/",
       "https://verify.janoshik.com/tests/248761-Retatrutide_pen_30mg_924W6UEWQX48",
@@ -3734,7 +3734,7 @@ globalThis.RETATRUTIDE_DATA = [
     ],
     "source": "janoshik",
     "reachable": true,
-    "last_updated": "2026-12-05T18:28:39.837Z"
+    "last_updated": "2026-12-06T19:46:58.000Z"
   },
   {
     "domain": "blackfin.live",
