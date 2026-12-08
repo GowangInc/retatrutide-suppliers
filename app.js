@@ -37,7 +37,7 @@
     } catch { toast('Saved notes could not be read in this browser. You can import a notes export.'); }
   }
   const entryFor = supplier => notes[supplier.domain] || {};
-  const statusFor = supplier => entryFor(supplier).status || (['contacted', 'dead'].includes(supplier.outreach_status) ? supplier.outreach_status : 'new');
+  const statusFor = supplier => entryFor(supplier).status || (Object.hasOwn(statuses, supplier.outreach_status) ? supplier.outreach_status : 'new');
   function saveNotes() {
     try {
       const updated = new Date().toLocaleString();
