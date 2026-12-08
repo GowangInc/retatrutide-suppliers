@@ -8,10 +8,10 @@
   <meta name="theme-color" content="#f5f4ee">
   <title>Retatrutide Supplier Database — Supplier Atlas</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="tokens.css?v=atlas-9">
-  <link rel="stylesheet" href="styles.css?v=atlas-9">
-  <script src="data.js?v=atlas-9" defer></script>
-  <script src="app.js?v=atlas-9" defer></script>
+  <link rel="stylesheet" href="tokens.css?v=atlas-10">
+  <link rel="stylesheet" href="styles.css?v=atlas-10">
+  <script src="data.js?v=atlas-10" defer></script>
+  <script src="app.js?v=atlas-10" defer></script>
 </head>
 <body data-compound="retatrutide">
   <a class="skip-link" href="#directory">Skip to supplier directory</a>
@@ -31,7 +31,7 @@
       <div class="section-heading"><div class="heading-group"><span class="section-index">01 /</span><h2 id="directory-title">Supplier directory</h2></div><div class="view-toggle" role="group" aria-label="Directory layout"><button type="button" data-view-button="grid" aria-label="Grid view" aria-pressed="true" title="Grid view"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="2" y="2" width="4" height="4"/><rect x="10" y="2" width="4" height="4"/><rect x="2" y="10" width="4" height="4"/><rect x="10" y="10" width="4" height="4"/></svg></button><button type="button" data-view-button="list" aria-label="List view" aria-pressed="false" title="List view"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M2 3h12M2 8h12M2 13h12"/></svg></button></div></div>
       <form class="filters" id="filters" role="search" onsubmit="return false">
         <label class="field search-field"><span class="field-label">Search the directory</span><span class="search-box"><svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><input id="search" type="search" placeholder="Domain, company, location or notes…" autocomplete="off"></span></label>
-        <label class="field"><span class="field-label">Contact status</span><select id="statusFilter"><option value="">All statuses</option><option value="new">Not contacted</option><option value="contacted">Inquiry sent</option><option value="replied">In conversation</option><option value="ordered">Shipped</option><option value="dead">Dead</option></select></label><label class="field"><span class="field-label">Research source</span><select id="sourceFilter"><option value="all">All sources</option><option value="janoshik">Janoshik registry</option><option value="other">Other research sources</option></select></label>
+        <label class="field"><span class="field-label">Contact status</span><select id="statusFilter"><option value="">All statuses</option><option value="new">Not contacted</option><option value="contacted">Inquiry sent</option><option value="replied">In conversation</option><option value="placed">Order placed</option><option value="ordered">Shipped</option><option value="dead">Dead</option></select></label><label class="field"><span class="field-label">Research source</span><select id="sourceFilter"><option value="all">All sources</option><option value="janoshik">Janoshik registry</option><option value="other">Other research sources</option></select></label>
         <div class="filter-options"><div class="checks"><label class="check"><input id="chinaOnly" type="checkbox">China-based only</label><label class="check"><input id="shipChinaOnly" type="checkbox">Ships to China only</label></div><div class="filter-actions"><button id="reset" type="button" class="text-button">Reset filters</button><button id="export" type="button" class="button">Export notes ↓</button></div></div>
       </form>
       <details class="workspace-tools"><summary>Workspace tools</summary><div class="workspace-actions"><button type="button" id="import" class="button secondary">Import notes ↑</button><button type="button" id="downloadHtml" class="button secondary">Download HTML ↓</button><button type="button" id="clearNotes" class="text-button">Clear saved notes</button><input class="sr-only" type="file" id="importFile" accept=".json,application/json" tabindex="-1" aria-label="Import notes JSON"></div><p class="saved-status" id="lastSaved"></p></details>
